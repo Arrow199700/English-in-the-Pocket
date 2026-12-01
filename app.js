@@ -108,7 +108,7 @@
   function render() {
     syncTabs();
     if (view === "fav" && !user) {
-      statusEl.textContent = "Preferiti";
+      statusEl.textContent = "";
       document.getElementById("favCount").textContent = "0";
 
       listEl.innerHTML =
