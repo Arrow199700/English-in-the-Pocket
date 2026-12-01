@@ -5,10 +5,7 @@
     eng: { name: "English", label: "inglese", beta: false, flag: "bandiera_eng.svg",alt: "Bandiera inglese", prefix: "",    ph: "Cerca in italiano o in inglese", voice: /^en[-_](GB|US|AU|IE)/i, lang: "en-GB" },
     de:  { name: "Deutsch", label: "tedesco", beta: true,  flag: "bandiera_de.svg", alt: "Bandiera tedesca", prefix: "de:", ph: "Cerca in italiano o in tedesco", voice: /^de[-_](DE|AT|CH)/i,    lang: "de-DE" }
   };
-  var FLAG= {
-    en: { flag: "bandiera_eng.svg" },
-    de: { flag: "bandiera_de.svg" }
-  };
+
   var LANG_ORDER = ["eng", "de"];
   var DATA = window.LANG_DATA || {};
   var curLang = "eng";
