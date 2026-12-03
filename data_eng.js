@@ -14,7 +14,12 @@ window.CATEGORIES = [
  ["I work as a", "Lavoro come", "I work as a nurse.", "Lavoro come infermiera.", "Per la professione si usa as, non like.", "lavoro lavorare professione mestiere impiego"],
  ["I earn…", "Guadagno…", "I earn enough to live comfortably.", "Guadagno abbastanza per vivere bene.", "Earn = guadagnare con il lavoro.", "guadagnare guadagno stipendio lavoro"],
  ["I'd like to apply for…", "Vorrei fare domanda per…", "I'd like to apply for the job.", "Vorrei fare domanda per quel lavoro.", "Apply for = fare domanda per, candidarsi a.", "candidarsi domanda lavoro posizione"],
- ["I design…", "Progetto…", "I design websites for small businesses.", "Progetto siti web per piccole imprese.", "Design = progettare, ideare. Per disegnare a mano si usa draw.", "progettare ideare disegnare sito web lavoro"]
+ ["I design…", "Progetto…", "I design websites for small businesses.", "Progetto siti web per piccole imprese.", "Design = progettare, ideare. Per disegnare a mano si usa draw.", "progettare ideare disegnare sito web lavoro"],
+ ["I can't afford it.", "Non me lo posso permettere.", "I can't afford a new car right now.", "Non posso permettermi una macchina nuova in questo momento.", "Afford = potersi permettere qualcosa, spesso economicamente.", "potersi permettere soldi costo economico"],
+ ["I can manage.", "Me la cavo. Ce la faccio.", "Don't worry, I can manage on my own.", "Non preoccuparti, me la cavo da solo.", "Manage = riuscire a cavarsela, gestire una situazione.", "cavarsela gestire riuscire da solo"],
+ ["How do you manage?", "Come fai? Come te la cavi?", "How do you manage with such a busy schedule?", "Come fai con un programma così pieno?", "Manage = organizzarsi o cavarsela in una situazione difficile.", "gestire organizzarsi cavarsela"],
+ ["I'll manage somehow.", "Me la caverò in qualche modo.", "It's difficult, but I'll manage somehow.", "È difficile, ma me la caverò in qualche modo.", "Manage somehow = trovare un modo per farcela.", "cavarsela trovare un modo riuscire"],
+ ["I can't afford to miss it.", "Non posso permettermi di perdermi.", "I can't afford to miss this opportunity.", "Non posso permettermi di perdere questa opportunità.", "Afford to + verbo = potersi permettere di fare qualcosa.", "potersi permettere opportunità rischio"]
 ]},
 { id:"conoscere", title:"Conoscere qualcuno", items:[
  ["How's it going?","Come va?","","","Informale."],
@@ -63,7 +68,14 @@ window.CATEGORIES = [
  ["Did you notice her new haircut?","Hai notato il suo nuovo taglio di capelli?","I didn't notice you came in.","Non mi sono accorto che eri entrato.","","notare accorgersi notice"],
  ["I'll reply tonight.", "Rispondo stasera.", "I'll reply to your message tonight.", "Rispondo al tuo messaggio stasera.", "Reply to = rispondere a un messaggio o a una domanda.", "rispondere risposta messaggio email"],
  ["I promise…", "Prometto…", "I promise I'll call you tomorrow.", "Prometto che ti chiamo domani.", "", "promettere prometto promessa"],
- ["I didn't recognize you.", "Non ti avevo riconosciuto.", "I didn't recognize you with the beard.", "Non ti avevo riconosciuto con la barba.", "In inglese britannico si scrive recognise.", "riconoscere riconosciuto barba"]
+ ["I didn't recognize you.", "Non ti avevo riconosciuto.", "I didn't recognize you with the beard.", "Non ti avevo riconosciuto con la barba.", "In inglese britannico si scrive recognise.", "riconoscere riconosciuto barba"],
+ ["I trust you.", "Mi fido di te.", "I trust you with this.", "Mi fido di te per questa cosa.", "Trust = fidarsi di una persona o di una sua capacità.", "fidarsi fiducia affidabilità"],
+ ["You can rely on me.", "Puoi contare su di me.", "You can rely on me to finish it on time.", "Puoi contare su di me per finirlo in tempo.", "Rely on = contare su qualcuno o su qualcosa.", "contare su affidarsi fiducia"],
+ ["I'm sorry, I apologise.", "Mi dispiace, mi scuso.", "I apologise for the confusion.", "Mi scuso per l'equivoco.", "Apologise è più formale di sorry.", "scusarsi apologia formale errore"],
+ ["I forgive you.", "Ti perdono.", "It's okay, I forgive you.", "Va bene, ti perdono.", "Forgive = perdonare qualcuno per qualcosa.", "perdonare perdono rancore"],
+ ["I'm here to support you.", "Sono qui per sostenerti.", "I'm here to support you through this.", "Sono qui per sostenerti in questo momento.", "Support = sostenere emotivamente o concretamente.", "sostenere aiuto appoggio"],
+ ["That annoys me.", "Mi dà fastidio.", "It annoys me when people are late.", "Mi dà fastidio quando le persone arrivano tardi.", "Annoy = dare fastidio o irritare.", "fastidio irritare seccare"],
+ ["I feel embarrassed.", "Mi sento in imbarazzo.", "I felt embarrassed when I made that mistake.", "Mi sono sentito in imbarazzo quando ho fatto quell'errore.", "Embarrassed = in imbarazzo, a disagio.", "imbarazzo disagio vergogna"]
 ]},
 { id:"proporre", title:"Organizzarsi e proporre", items:[
  ["Do you feel like…?","Ti va di…?","Do you feel like going out?","Ti va di uscire?","Dopo “feel like” si usa -ing."],
@@ -82,7 +94,13 @@ window.CATEGORIES = [
  ["I'd like to invite you to…","Vorrei invitarti a…","She invited us to dinner.","Ci ha invitati a cena.","","invitare invite"],
  ["I suggest…","Propongo di… / Suggerisco di…","I suggest taking a taxi.","Propongo di prendere un taxi.","Si usa suggest + -ing.","suggerire proporre suggest"],
  ["The sun is shining.", "C'è il sole.", "The sun is shining, so let's go out.", "C'è il sole, quindi usciamo.", "Alla lettera: il sole brilla.", "splendere brillare sole luce bel tempo"],
- ["Let's arrange a time.", "Fissiamo un orario.", "Let's arrange a time to meet.", "Fissiamo un orario per vederci.", "Arrange = organizzare, fissare.", "organizzare fissare accordarsi appuntamento"]
+ ["Let's arrange a time.", "Fissiamo un orario.", "Let's arrange a time to meet.", "Fissiamo un orario per vederci.", "Arrange = organizzare, fissare.", "organizzare fissare accordarsi appuntamento"],
+ ["Let's book a table.", "Prenotiamo un tavolo.", "Let's book a table for Friday evening.", "Prenotiamo un tavolo per venerdì sera.", "Book = prenotare, spesso ristorante, hotel o viaggio.", "prenotare riservare tavolo hotel"],
+ ["I need to cancel it.", "Devo annullarlo.", "I need to cancel my appointment.", "Devo annullare il mio appuntamento.", "Cancel = annullare un impegno o una prenotazione.", "annullare cancellare appuntamento prenotazione"],
+ ["Can we postpone it?", "Possiamo rimandarlo?", "Can we postpone the meeting until next week?", "Possiamo rimandare la riunione alla prossima settimana?", "Postpone = rimandare a un momento successivo.", "rimandare posticipare riunione"],
+ ["Let's reschedule.", "Riprogrammiamo.", "Let's reschedule for Thursday.", "Riprogrammiamo per giovedì.", "Reschedule = cambiare data o ora di un impegno.", "riprogrammare cambiare data appuntamento"],
+ ["Can you confirm?", "Puoi confermare?", "Can you confirm the time?", "Puoi confermare l'orario?", "Confirm = confermare un dettaglio o una decisione.", "confermare conferma dettaglio"],
+ ["Let's find a compromise.", "Troviamo un compromesso.", "Let's find a compromise that works for both of us.", "Troviamo un compromesso che vada bene per entrambi.", "Compromise = trovare una soluzione intermedia.", "compromesso soluzione accordo"]
 ]},
 { id:"accettare", title:"Accettare e rifiutare", items:[
  ["I'd love to.","Mi piacerebbe molto. / Volentieri."],
@@ -95,7 +113,12 @@ window.CATEGORIES = [
  ["Maybe another time.","Magari un'altra volta."],
  ["I'd rather not, thanks.","Preferirei di no, grazie."],
  ["Of course!","Certo! / Naturalmente!","Can you help me? — Of course!","Puoi aiutarmi? — Certo!"],
- ["No problem.","Nessun problema.","Sorry! — No problem.","Scusa! — Nessun problema."]
+ ["No problem.","Nessun problema.","Sorry! — No problem.","Scusa! — Nessun problema."],
+ ["I agree to that.", "Sono d'accordo con questo.", "I agree to the new plan.", "Sono d'accordo con il nuovo piano.", "Agree to = accettare o essere d'accordo con una proposta.", "accettare d'accordo proposta"],
+ ["I refuse.", "Rifiuto.", "I refuse to accept that excuse.", "Rifiuto di accettare quella scusa.", "Refuse = rifiutare in modo deciso.", "rifiutare rifiuto rifiuto deciso"],
+ ["I'd rather decline.", "Preferirei declinare.", "I'd rather decline the invitation.", "Preferirei declinare l'invito.", "Decline = rifiutare in modo cortese.", "declinare rifiutare cortese invito"],
+ ["I accept your apology.", "Accetto le tue scuse.", "I accept your apology, but please be careful next time.", "Accetto le tue scuse, ma per favore fai attenzione la prossima volta.", "Accept an apology = accettare le scuse di qualcuno.", "accettare scuse perdonare"],
+ ["I want to apologise.", "Voglio scusarmi.", "I want to apologise for being late.", "Voglio scusarmi per il ritardo.", "Apologise = scusarsi formalmente.", "scusarsi formale ritardo"]
 ]},
 { id:"futuro", title:"Progetti e futuro", items:[
  ["I'm going to…","Ho intenzione di…","I'm going to visit a friend this weekend.","Questo fine settimana andrò a trovare un amico."],
@@ -107,7 +130,13 @@ window.CATEGORIES = [
  ["I haven't decided yet.","Non ho ancora deciso."],
  ["I'll see how I feel.","Vedrò come mi sento."],
  ["It's going to rain.", "Sta per piovere.", "Take an umbrella. It's going to rain.", "Prendi l'ombrello. Sta per piovere.", "", "piovere pioggia pioverà ombrello tempo"],
- ["I want to become…", "Voglio diventare…", "She wants to become a teacher.", "Lei vuole diventare insegnante.", "become - became - become, verbo irregolare.", "diventare divento diventato insegnante"]
+ ["I want to become…", "Voglio diventare…", "She wants to become a teacher.", "Lei vuole diventare insegnante.", "become - became - become, verbo irregolare.", "diventare divento diventato insegnante"],
+ ["I need to prepare.", "Devo prepararmi.", "I need to prepare for the interview.", "Devo prepararmi per il colloquio.", "Prepare = prepararsi o preparare qualcosa.", "preparare prepararsi colloquio"],
+ ["I want to apply.", "Voglio candidarmi.", "I want to apply for this position.", "Voglio candidarmi per questa posizione.", "Apply = fare domanda o candidarsi.", "candidarsi domanda lavoro posizione"],
+ ["I hope to achieve it.", "Spero di raggiungerlo.", "I hope to achieve my goals this year.", "Spero di raggiungere i miei obiettivi quest'anno.", "Achieve = raggiungere un obiettivo o un risultato.", "raggiungere obiettivo risultato successo"],
+ ["I want to succeed.", "Voglio avere successo.", "I want to succeed in my career.", "Voglio avere successo nella mia carriera.", "Succeed = riuscire o avere successo.", "riuscire successo carriera"],
+ ["I don't want to fail.", "Non voglio fallire.", "I don't want to fail this exam.", "Non voglio fallire questo esame.", "Fail = fallire o non riuscire.", "fallire non riuscire esame"],
+ ["I want to quit.", "Voglio smettere.", "I want to quit smoking.", "Voglio smettere di fumare.", "Quit = smettere o lasciare un'attività.", "smettere lasciare fumare lavoro"]
 ]},
 { id:"gusti", title:"Gusti ed emozioni", items:[
  ["I feel…","Mi sento…","I feel a bit tired.","Mi sento un po' stanco."],
@@ -130,7 +159,13 @@ window.CATEGORIES = [
  ["I don't feel well.","Non mi sento bene. / Sto male.","I don't feel well, I think I'll go home.","Non mi sento bene, credo che tornerò a casa."],
  ["You seem tired.","Sembri stanco.","It seems like a good idea.","Sembra una buona idea.","","sembrare apparire seem"],
  ["I just want to relax.", "Voglio solo rilassarmi.", "After work, I just want to relax at home.", "Dopo il lavoro voglio solo rilassarmi a casa.", "", "rilassarsi rilassare relax riposo"],
- ["I like to create…", "Mi piace creare…", "I like to create my own recipes.", "Mi piace creare le mie ricette.", "Create = creare, inventare qualcosa di nuovo.", "creare creo inventare ricette"]
+ ["I like to create…", "Mi piace creare…", "I like to create my own recipes.", "Mi piace creare le mie ricette.", "Create = creare, inventare qualcosa di nuovo.", "creare creo inventare ricette"],
+ ["I really enjoy it.", "Mi piace davvero.", "I really enjoy spending time with friends.", "Mi piace davvero passare del tempo con gli amici.", "Enjoy = godersi o divertirsi con qualcosa.", "godersi divertirsi piacere"],
+ ["I appreciate your help.", "Apprezzo il tuo aiuto.", "I appreciate your help with this.", "Apprezzo il tuo aiuto con questo.", "Appreciate = apprezzare o essere grato.", "apprezzare grato aiuto"],
+ ["I miss you.", "Mi manchi.", "I miss you when you're away.", "Mi manchi quando sei via.", "Miss = sentire la mancanza di qualcuno o qualcosa.", "mancare mancanza sentire"],
+ ["I regret it.", "Me ne pento.", "I regret not studying harder.", "Mi pento di non aver studiato di più.", "Regret = pentirsi di qualcosa.", "pentirsi rimpianto rammarico"],
+ ["I prefer to stay home.", "Preferisco restare a casa.", "I prefer to stay home tonight.", "Preferisco restare a casa stasera.", "Prefer = preferire una cosa a un'altra.", "preferire scelta preferenza"],
+ ["I try to avoid it.", "Cerco di evitarlo.", "I try to avoid traffic in the morning.", "Cerco di evitare il traffico al mattino.", "Avoid = evitare o sfuggire a qualcosa.", "evitare sfuggire traffico"]
 ]},
 { id:"opinioni", title:"Opinioni, dubbi e decisioni", items:[
  ["I think…","Penso che…","I think it's a good idea.","Penso che sia una buona idea."],
@@ -153,7 +188,13 @@ window.CATEGORIES = [
  ["We need to discuss…","Dobbiamo discutere di…","We need to discuss the plan.","Dobbiamo discutere del piano.","Non si dice “discuss about”.","discutere parlare di discuss"],
  ["I didn't expect that.","Non me l'aspettavo.","I'm expecting a call.","Aspetto una telefonata.","Expect = aspettarsi o prevedere che qualcosa accada. Per l'attesa generica si usa wait: Wait for me.","aspettarsi prevedere aspettare attendere expect"],
  ["I disagree.", "Non sono d'accordo.", "I disagree with you, but I understand your point.", "Non sono d'accordo con te, ma capisco il tuo punto di vista.", "Disagree with = non essere d'accordo con.", "non essere d'accordo disaccordo dissentire"],
- ["It doesn't matter.", "Non importa.", "It doesn't matter if we're late.", "Non importa se siamo in ritardo.", "Matter = importare, avere importanza.", "importare non importa contare"]
+ ["It doesn't matter.", "Non importa.", "It doesn't matter if we're late.", "Non importa se siamo in ritardo.", "Matter = importare, avere importanza.", "importare non importa contare"],
+ ["Let's compare them.", "Confrontiamoli.", "Let's compare the two options.", "Confrontiamo le due opzioni.", "Compare = confrontare o paragonare.", "confrontare paragonare opzioni"],
+ ["I need to decide.", "Devo decidere.", "I need to decide what to do next.", "Devo decidere cosa fare dopo.", "Decide = prendere una decisione.", "decidere decisione scelta"],
+ ["I can't choose.", "Non riesco a scegliere.", "I can't choose between these two.", "Non riesco a scegliere tra questi due.", "Choose = scegliere tra più opzioni.", "scegliere scelta opzione"],
+ ["I doubt it.", "Ne dubito.", "I doubt it will work.", "Dubito che funzioni.", "Doubt = dubitare o avere perplessità.", "dubitare dubbio perplessità"],
+ ["I just realised.", "Mi sono appena accorto.", "I just realised I forgot my keys.", "Mi sono appena accorto che ho dimenticato le chiavi.", "Realise = accorgersi o rendersi conto.", "accorgersi rendersi conto capire"],
+ ["I have to admit.", "Devo ammettere.", "I have to admit, I was wrong.", "Devo ammettere che avevo torto.", "Admit = ammettere o riconoscere qualcosa.", "ammettere riconoscere errore"]
 ]},
 { id:"bisogni", title:"Volere e avere bisogno", items:[
  ["I need to…","Devo… / Ho bisogno di…","I need to get some sleep.","Ho bisogno di dormire un po'.","Dopo “need to” si usa il verbo base."],
@@ -162,7 +203,13 @@ window.CATEGORIES = [
  ["I don't want to…","Non voglio…","I don't want to rush.","Non voglio avere fretta."],
  ["What would you like to do?","Che cosa ti piacerebbe fare?","What would you like to do tonight?","Che cosa ti piacerebbe fare stasera?"],
  ["I'd rather…","Preferirei…","I'd rather stay home.","Preferirei restare a casa.","Dopo “I'd rather” il verbo è alla forma base, senza “to”."],
- ["All I need is…","Mi serve solo…","All I need is a little time.","Mi serve solo un po' di tempo."]
+ ["All I need is…","Mi serve solo…","All I need is a little time.","Mi serve solo un po' di tempo."],
+ ["Can you share it with me?", "Puoi condividerlo con me?", "Can you share the document with me?", "Puoi condividere il documento con me?", "Share = condividere o dividere qualcosa.", "condividere dividere documento"],
+ ["I can offer you help.", "Posso offrirti aiuto.", "I can offer you help if you need it.", "Posso offrirti aiuto se ne hai bisogno.", "Offer = offrire o proporre qualcosa.", "offrire proporre aiuto"],
+ ["Can you provide it?", "Puoi fornirlo?", "Can you provide the details?", "Puoi fornire i dettagli?", "Provide = fornire o dare qualcosa di necessario.", "fornire dare dettagli necessario"],
+ ["Can I borrow your pen?", "Posso prendere in prestito la tua penna?", "Can I borrow your charger?", "Posso prendere in prestito il tuo caricabatterie?", "Borrow = prendere in prestito qualcosa.", "prendere in prestito prestito caricabatterie"],
+ ["Could you lend me ten euros?", "Potresti prestarmi dieci euro?", "Can you lend me your umbrella?", "Puoi prestarmi il tuo ombrello?", "Lend = dare in prestito qualcosa.", "prestare prestito ombrello"],
+ ["I need to solve it.", "Devo risolverlo.", "I need to solve this problem.", "Devo risolvere questo problema.", "Solve = risolvere o trovare una soluzione.", "risolvere soluzione problema"]
 ]},
 { id:"provare", title:"Provare e riuscire", items:[
  ["I'm trying to…","Sto cercando di…","I'm trying to eat better.","Sto cercando di mangiare meglio."],
@@ -174,7 +221,13 @@ window.CATEGORIES = [
  ["I'm getting better at…","Sto migliorando in…","I'm getting better at speaking English.","Sto migliorando nel parlare inglese."],
  ["It's worth trying.","Vale la pena provare.","It's difficult, but it's worth trying.","È difficile, ma vale la pena provare."],
  ["I want to improve my…", "Voglio migliorare il mio…", "I want to improve my English.", "Voglio migliorare il mio inglese.", "", "migliorare miglioro migliorarsi inglese"],
- ["I practise… every day.", "Mi esercito a… ogni giorno.", "I practise speaking English every day.", "Mi esercito a parlare inglese ogni giorno.", "Practise è l'ortografia britannica del verbo; in inglese americano si scrive practice.", "esercitarsi allenarsi praticare esercitare"]
+ ["I practise… every day.", "Mi esercito a… ogni giorno.", "I practise speaking English every day.", "Mi esercito a parlare inglese ogni giorno.", "Practise è l'ortografia britannica del verbo; in inglese americano si scrive practice.", "esercitarsi allenarsi praticare esercitare"],
+ ["I practise every day.", "Mi esercito ogni giorno.", "I practise speaking English every day.", "Mi esercito a parlare inglese ogni giorno.", "Practise = esercitarsi o allenarsi.", "esercitarsi allenarsi pratica"],
+ ["I want to improve.", "Voglio migliorare.", "I want to improve my English.", "Voglio migliorare il mio inglese.", "Improve = migliorare o perfezionare.", "migliorare perfezionare inglese"],
+ ["I managed to do it.", "Sono riuscito a farlo.", "I managed to finish it on time.", "Sono riuscito a finirlo in tempo.", "Manage to = riuscire a fare qualcosa.", "riuscire fare completare"],
+ ["I won't give up.", "Non mollo.", "I won't give up on this.", "Non mollo su questo.", "Give up = rinunciare o mollare.", "rinunciare mollare arrendersi"],
+ ["I'll keep trying.", "Continuerò a provare.", "I'll keep trying until I succeed.", "Continuerò a provare finché non ci riuscirò.", "Keep trying = continuare a provare.", "continuare provare insistere"],
+ ["I want to apologise.", "Voglio scusarmi.", "I want to apologise for being late.", "Voglio scusarmi per il ritardo.", "Apologise = scusarsi formalmente.", "scusarsi formale ritardo"]
 ]},
 { id:"aiuto", title:"Chiedere e offrire aiuto", items:[
  ["Could you help me with…?","Potresti aiutarmi con…?","Could you help me with this bag?","Potresti aiutarmi con questa borsa?"],
@@ -215,7 +268,13 @@ window.CATEGORIES = [
  ["Could you draw me a map?", "Potresti disegnarmi una mappa?", "Could you draw me a map? I'm bad with directions.", "Potresti disegnarmi una mappa? Mi oriento male.", "", "disegnare disegna mappa cartina schizzo"],
  ["Let me introduce you to…", "Lascia che ti presenti…", "Let me introduce you to my sister, Anna.", "Lascia che ti presenti mia sorella Anna.", "Introduce = presentare qualcuno a qualcuno.", "presentare presento conoscere qualcuno sorella"],
  ["Could you answer the phone?", "Puoi rispondere al telefono?", "Could you answer the phone? My hands are full.", "Puoi rispondere al telefono? Ho le mani occupate.", "Si dice answer the phone, senza to.", "rispondere risposta telefono rispondi"],
- ["Can I print this?", "Posso stampare questo?", "Can I print this here?", "Posso stamparlo qui?", "", "stampare stampa stampante documento"]
+ ["Can I print this?", "Posso stampare questo?", "Can I print this here?", "Posso stamparlo qui?", "", "stampare stampa stampante documento"],
+ ["Can you explain it?", "Puoi spiegarlo?", "Can you explain it in simple terms?", "Puoi spiegarlo in termini semplici?", "Explain = spiegare o chiarire qualcosa.", "spiegare chiarire semplice"],
+ ["Can you translate it?", "Puoi tradurlo?", "Can you translate this for me?", "Puoi tradurlo per me?", "Translate = tradurre da una lingua all'altra.", "tradurre lingua traduzione"],
+ ["Let me check.", "Fammi controllare.", "Let me check the schedule.", "Fammi controllare il programma.", "Check = controllare o verificare.", "controllare verificare programma"],
+ ["Don't forget to remind me.", "Non dimenticare di ricordarmelo.", "Don't forget to remind me about the meeting.", "Non dimenticare di ricordarmi della riunione.", "Remind = ricordare a qualcuno qualcosa.", "ricordare ricordare a qualcuno riunione"],
+ ["I want to warn you.", "Voglio avvisarti.", "I want to warn you about the traffic.", "Voglio avvisarti del traffico.", "Warn = avvisare o mettere in guardia.", "avvisare mettere in guardia traffico"],
+ ["I recommend this.", "Lo consiglio.", "I recommend this restaurant.", "Consiglio questo ristorante.", "Recommend = consigliare o suggerire.", "consigliare suggerire ristorante"]
 ]},
 { id:"passato", title:"Raccontare il passato", items:[
  ["I went to…","Sono andato a…","I went to a concert last night.","Ieri sera sono andato a un concerto.","go → went → gone"],
@@ -456,7 +515,13 @@ window.CATEGORIES = [
  ["I can't connect to…", "Non riesco a collegarmi a…", "I can't connect to the Wi-Fi.", "Non riesco a collegarmi al Wi-Fi.", "Connect to = collegarsi a.", "collegarsi connettersi wifi internet rete"],
  ["Someone stole my…", "Mi hanno rubato…", "Someone stole my bike.", "Mi hanno rubato la bici.", "steal - stole - stolen, verbo irregolare.", "rubare rubato furto bici"],
  ["I burned the toast.", "Ho bruciato il toast.", "I burned the toast again.", "Ho bruciato di nuovo il toast.", "Il passato è burned o burnt.", "bruciare bruciato ustione toast"],
- ["I always lose my keys.", "Perdo sempre le chiavi.", "I always lose my keys. I need a hook by the door.", "Perdo sempre le chiavi. Mi serve un gancio vicino alla porta.", "lose - lost - lost. Con una sola o è il verbo; loose con due o è un aggettivo.", "perdere perdo perso smarrire chiavi"]
+ ["I always lose my keys.", "Perdo sempre le chiavi.", "I always lose my keys. I need a hook by the door.", "Perdo sempre le chiavi. Mi serve un gancio vicino alla porta.", "lose - lost - lost. Con una sola o è il verbo; loose con due o è un aggettivo.", "perdere perdo perso smarrire chiavi"],
+ ["I need to report it.", "Devo segnalarlo.", "I need to report the problem.", "Devo segnalare il problema.", "Report = segnalare o riferire qualcosa.", "segnalare riferire problema"],
+ ["I want to complain.", "Voglio lamentarmi.", "I want to complain about the service.", "Voglio lamentarmi del servizio.", "Complain = lamentarsi o fare reclamo.", "lamentarsi reclamo servizio"],
+ ["Can you replace it?", "Puoi sostituirlo?", "Can you replace the broken part?", "Puoi sostituire la parte rotta?", "Replace = sostituire o cambiare qualcosa.", "sostituire cambiare parte rotta"],
+ ["Can you repair it?", "Puoi ripararlo?", "Can you repair my bike?", "Puoi riparare la mia bici?", "Repair = riparare o sistemare qualcosa.", "riparare sistemare bici"],
+ ["I need to solve it.", "Devo risolverlo.", "I need to solve this problem.", "Devo risolvere questo problema.", "Solve = risolvere o trovare una soluzione.", "risolvere soluzione problema"],
+ ["I want to apologise.", "Voglio scusarmi.", "I want to apologise for being late.", "Voglio scusarmi per il ritardo.", "Apologise = scusarsi formalmente.", "scusarsi formale ritardo"]
 ]},
 { id:"capire", title:"Capire e farsi capire", items:[
  ["Sorry, I didn't catch that.","Scusa, non ho capito quello che hai detto."],
