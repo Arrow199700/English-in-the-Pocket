@@ -63,7 +63,7 @@ In VS Code i passi 4-6 sono: **+**, messaggio con la spunta, poi **Sync Changes*
 - **Messaggi di commit** brevi e chiari (per esempio "Aggiungo modi di dire"): fra un mese ti servono per ritrovare cosa hai cambiato.
 
 ## Come aggiungere o modificare frasi
-Apri `data.js`. Le frasi sono raggruppate in sotto-liste (`CATEGORIES`); in fondo al file, `SECTIONS` le riunisce in 8 sezioni. Ogni frase ha questa forma:
+Apri `data_eng.js` o altri es.  `data_de.js`. Le frasi sono raggruppate in sotto-liste (`CATEGORIES`); in fondo al file, `SECTIONS` le riunisce in 8 sezioni. Ogni frase ha questa forma:
 
     ["inglese", "italiano", "esempio inglese", "esempio italiano", "nota facoltativa"]
 
