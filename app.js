@@ -153,6 +153,17 @@
 
     listEl.innerHTML = html;
 
+    var nSec = listEl.querySelectorAll("details.cat").length;
+    if (!total) {
+      statusEl.textContent = "";
+    } else if (view === "fav" && !searching) {
+      statusEl.textContent = total + (total === 1 ? " preferita" : " preferite");
+    } else {
+      statusEl.textContent = total +
+        (searching ? (total === 1 ? " risultato" : " risultati") : (total === 1 ? " espressione" : " espressioni")) +
+        " in " + nSec + (nSec === 1 ? " sezione" : " sezioni");
+    }
+
     listEl.querySelectorAll("details.cat").forEach(function (card) {
       var btn = document.createElement("button");
       btn.type = "button";

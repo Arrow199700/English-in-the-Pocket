@@ -238,18 +238,14 @@ mark{background:var(--mark);color:inherit;border-radius:3px;padding:0 1px}
 
 /*Support me - Buy me a coffee*/
 
-.statusrow {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  margin: 16px 2px 8px;
-}
-.statusrow .status { margin: 0; }
+.supportrow{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-top:10px}
+.supportrow .status{margin:0;min-height:0;flex:1;min-width:0;font-size:.85rem;line-height:1.2;padding-bottom:2px}
 
 .bmc-link { flex: none; line-height: 0; transition: transform .15s ease; }
 @media (hover: hover) { .bmc-link:hover { transform: translateY(-4px); } }
 .bmc-link:active { transform: scale(.95); }
+
+main.wrap{padding-top:6px} /* riduce lo spazio tra header e contenuto*/
 
 
 /** Comportamento LOcked GUest senza accesso a Preferiti **/
