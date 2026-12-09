@@ -118,9 +118,9 @@ Le traduzioni indicano il significato naturale nel contesto, non sempre la corri
 
 - **Irregolari:** restano come sono, finché non diventano un problema.
 
-- **Sezione "Parole" (portafoglio, foglie):** idea futura, non urgente.
+- **Sezione "Parole" aggiungere vicino alla barra di ricerca, il tag da assegnarci (per esempio se sto cercando qualcosa inerente al Lavoro allora vorrei già filtrare per argomento "Lavoro💼")
 
-- **Lingue multiple con le bandiere: in pausa.** parzialmente fatta ✅
+- **Lingue multiple con le bandiere: in pausa.**  fatta ✅
 
 - **Aggiungere una lingua di partenza** per rendere internazionale l'app, da fare quando e se otterrò più sostenitori
 

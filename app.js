@@ -18,7 +18,7 @@
     all = [];
     cats.forEach(function (c) {
       c.items.forEach(function (r, i) {
-        all.push({ id: LANGS[code].prefix + c.id + "-" + (i + 1), cat: c.id, title: c.title, en: r[0], it: r[1], ex: r[2] || "", exIt: r[3] || "", note: r[4] || "", kw: r[5] || "" });
+        all.push({ id: LANGS[code].prefix + c.id + "-" + (i + 1), cat: c.id, title: c.title, en: r[0], it: r[1], ex: r[2] || "", exIt: r[3] || "", note: r[4] || "", kw: r[5] || "", topic: r[6] || "" });
       });
     });
     sectionsMain = buildSections(D.SECTIONS);
@@ -67,13 +67,32 @@
 
   function saveLocal() { try { localStorage.setItem(LS_KEY, JSON.stringify(Array.from(favs))); } catch (e) {} }
   function norm(s) { return (s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[’]/g, "'"); }
+  var STOP = ["di","a","da","in","con","su","per","tra","fra","il","lo","la","i","gli","le","un","uno","una","e","o","del","della","dei","delle","al","alla","the","an","to","of","and","or","der","die","das","ein","eine","und"];
+  function stem(w) { return w.length > 4 ? w.slice(0, -1) : w; }
+  function terms() {
+    return norm(query).trim().split(/[\s,.;:!?\/]+/)
+      .filter(function (w) { return w && STOP.indexOf(w) < 0; })
+      .map(stem);
+  }
   function esc(s) { return (s || "").replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function hl(text) {
-    var t = esc(text), q = norm(query).trim();
-    if (!q) return t;
-    var n = norm(text), idx = n.indexOf(q);
-    if (idx < 0 || n.length !== text.length) return t;
-    return esc(text.slice(0, idx)) + "<mark>" + esc(text.slice(idx, idx + q.length)) + "</mark>" + esc(text.slice(idx + q.length));
+    var t = terms(); if (!t.length) return esc(text);
+    var n = norm(text);
+    if (n.length !== text.length) return esc(text);
+    var marks = [];
+    t.forEach(function (w) {
+      var i = n.indexOf(w);
+      while (i >= 0) { marks.push([i, i + w.length]); i = n.indexOf(w, i + w.length); }
+    });
+    if (!marks.length) return esc(text);
+    marks.sort(function (a, b) { return a[0] - b[0]; });
+    var out = "", pos = 0;
+    marks.forEach(function (m) {
+      if (m[0] < pos) return;
+      out += esc(text.slice(pos, m[0])) + "<mark>" + esc(text.slice(m[0], m[1])) + "</mark>";
+      pos = m[1];
+    });
+    return out + esc(text.slice(pos));
   }
 
   function matches(it) {
@@ -82,9 +101,12 @@
     if (!q) return true;
     var tp = topicOf();
     if (tp) return it.cat.indexOf(tp) === 0;
-    var hay = it.en + " " + it.it + " " + it.ex + " " + it.exIt + " " + it.kw;
+    var hay = it.en + " " + it.it + " " + it.ex + " " + it.exIt + " " + it.kw + " " + it.topic;
     if (q.length >= 3) hay += " " + it.title;
-    return norm(hay).indexOf(q) >= 0;
+    hay = norm(hay);
+    var t = terms();
+    if (!t.length) return hay.indexOf(q) >= 0;
+    return t.every(function (w) { return hay.indexOf(w) >= 0; });
   }
   
   var canSpeak = "speechSynthesis" in window;
