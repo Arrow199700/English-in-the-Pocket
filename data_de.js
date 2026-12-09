@@ -18,17 +18,20 @@ var CATEGORIES = [
  ["Ich schaffe das.", "Ce la faccio. Me la cavo.", "Keine Sorge, ich schaffe das allein.", "Non preoccuparti, me la cavo da solo.", "Schaffen = riuscire a fare o cavarsela.", "cavarsela riuscire fare da solo"],
  ["Wie schaffst du das?", "Come fai? Come te la cavi?", "Wie schaffst du das mit so einem vollen Terminkalender?", "Come fai con un programma così pieno?", "Schaffen = organizzarsi o cavarsela in una situazione difficile.", "gestire organizzarsi cavarsela"],
  ["Ich kann es mir nicht leisten, das zu verpassen.", "Non posso permettermi di perdermelo.", "Ich kann es mir nicht leisten, diese Gelegenheit zu verpassen.", "Non posso permettermi di perdere questa opportunità.", "Sich etwas leisten können + zu + infinito = potersi permettere di fare qualcosa.", "potersi permettere opportunità rischio"],
- ["Ich schaffe das.", "Ce la faccio. Me la cavo.", "Keine Sorge, ich schaffe das allein.", "Non preoccuparti, me la cavo da solo.", "Schaffen = riuscire a fare o cavarsela.", "cavarsela riuscire fare da solo"],
  ["Ich werde es irgendwie schaffen.", "Me la caverò in qualche modo.", "Es ist schwierig, aber ich werde es irgendwie schaffen.", "È difficile, ma me la caverò in qualche modo.", "Irgendwie schaffen = trovare un modo per farcela.", "cavarsela trovare un modo riuscire"],
  ["Ich habe es geschafft.", "Ce l'ho fatta.", "Ich habe es geschafft, es rechtzeitig zu beenden.", "Sono riuscito a finirlo in tempo.", "Schaffen = riuscire a fare qualcosa.", "riuscire fare completare"],
- ["Ich gebe nicht auf.", "Non mollo.", "Ich gebe bei dem nicht auf.", "Non mollo su questo.", "Aufgeben = rinunciare o mollare.", "rinunciare mollare arrendersi"]
+ ["Ich gebe nicht auf.", "Non mollo.", "Ich gebe dabei nicht auf.", "Non mollo su questo.", "Aufgeben = rinunciare o mollare.", "rinunciare mollare arrendersi"],
+ ["Ich bin Student / Studentin.", "Sono studente / studentessa.", "Ich bin Studentin und wohne in Rom.", "Sono studentessa e abito a Roma.", "Con le professioni non si usa l'articolo.", "studente università"],
+ ["Ich bin in … aufgewachsen.", "Sono cresciuto a / in…", "Ich bin in einem kleinen Dorf aufgewachsen.", "Sono cresciuto in un piccolo paese.", "Aufwachsen forma il Perfekt con sein.", "crescere infanzia"],
+ ["Ich interessiere mich für…", "Mi interesso di…", "Ich interessiere mich für Fotografie.", "Mi interesso di fotografia.", "Sich interessieren für + accusativo.", "interesse hobby passione"],
+ ["Ich bin selbstständig.", "Lavoro in proprio.", "Ich bin selbstständig und arbeite von zu Hause.", "Lavoro in proprio e lavoro da casa.", "", "autonomo libero professionista"]
 ]},
 { id:"conoscere", title:"Conoscere qualcuno", items:[
  ["Wie geht's?", "Come va?", "Hallo Anna, wie geht's?", "Ciao Anna, come va?", "Informale. In modo formale: Wie geht es Ihnen?", "come va come stai stare salute"],
  ["Ich heiße…", "Mi chiamo…", "Ich heiße Marco.", "Mi chiamo Marco.", "Heißen = chiamarsi. Anche: Mein Name ist…", "nome chiamarsi presentarsi"],
  ["Woher kommst du?", "Di dove sei?", "Woher kommst du? — Ich komme aus Neapel.", "Di dove sei? — Sono di Napoli.", "Alla lettera: da dove vieni? Per la provenienza si usa kommen aus.", "provenienza origine di dove venire"],
  ["Freut mich!", "Piacere!", "Ich bin Sara. — Freut mich!", "Sono Sara. — Piacere!", "Anche, in modo formale: Freut mich, Sie kennenzulernen.", "piacere conoscere presentazione"],
- ["Guten Morgen / Guten Tag / Guten Abend", "Buongiorno / Buon giorno / Buonasera", "Guten Morgen, wie kann ich helfen?", "Buongiorno, come posso aiutarla?", "Guten Tag si usa durante il giorno, anche nel pomeriggio.", "saluto buongiorno buonasera buon pomeriggio salutare"],
+ ["Guten Morgen / Guten Tag / Guten Abend", "Buongiorno / Buon pomeriggio / Buonasera", "Guten Morgen, wie kann ich helfen?", "Buongiorno, come posso aiutarla?", "Guten Tag si usa durante il giorno, anche nel pomeriggio.", "saluto buongiorno buonasera buon pomeriggio salutare"],
  ["Wie alt bist du?", "Quanti anni hai?", "Wie alt bist du? — Ich bin dreißig.", "Quanti anni hai? — Ne ho trenta.", "In tedesco si dice sono trenta (ich bin dreißig), non ho trenta anni.", "età anni quanti anni"],
  ["Sprichst du Englisch?", "Parli inglese?", "Entschuldigung, sprichst du Englisch?", "Scusa, parli inglese?", "Formale: Sprechen Sie Englisch?", "parlare lingua inglese"],
  ["Ich verstehe nicht.", "Non capisco.", "Tut mir leid, ich verstehe nicht.", "Mi dispiace, non capisco.", "", "capire capisco comprendere"],
@@ -38,7 +41,11 @@ var CATEGORIES = [
  ["Hallo!", "Ciao! / Salve!", "Hallo, ich bin Marco.", "Ciao, sono Marco.", "Hallo è informale. In Baviera e in Austria si sente anche Servus o Grüß Gott.", "ciao salve saluto"],
  ["du oder Sie?", "tu o Lei?", "Darf ich dich duzen?", "Posso darti del tu?", "Sie si usa con sconosciuti e nei contesti formali; du con amici, famiglia e coetanei.", "tu lei formale informale du sie duzen"],
  ["Das ist mein Freund / meine Freundin.", "Questo è il mio amico / la mia amica.", "Das ist mein Freund Paul.", "Questo è il mio amico Paul.", "Freund e Freundin possono significare anche fidanzato e fidanzata.", "amico amica presentare fidanzato"],
- ["Schön, dich kennenzulernen.", "Piacere di conoscerti.", "Schön, dich kennenzulernen!", "Piacere di conoscerti!", "Con Sie: Schön, Sie kennenzulernen.", "piacere conoscere incontrare"]
+ ["Schön, dich kennenzulernen.", "Piacere di conoscerti.", "Schön, dich kennenzulernen!", "Piacere di conoscerti!", "Con Sie: Schön, Sie kennenzulernen.", "piacere conoscere incontrare"],
+ ["Lange nicht gesehen!", "Quanto tempo!", "Hallo Paul, lange nicht gesehen!", "Ciao Paul, quanto tempo!", "Informale.", "quanto tempo rivedersi"],
+ ["Was machst du beruflich?", "Che lavoro fai?", "Was machst du beruflich? — Ich bin Ingenieur.", "Che lavoro fai? — Sono ingegnere.", "Formale: Was machen Sie beruflich?", "lavoro professione domanda"],
+ ["Darf ich mich vorstellen?", "Posso presentarmi?", "Darf ich mich vorstellen? Ich bin Giulia.", "Posso presentarmi? Sono Giulia.", "Formale.", "presentarsi presentazione"],
+ ["Wie geht es Ihnen?", "Come sta?", "Guten Tag, Herr Müller! Wie geht es Ihnen?", "Buongiorno, signor Müller! Come sta?", "Forma formale di Wie geht's?", "come sta formale"]
 ]},
 { id:"rapporti", title:"Rapporti e reazioni", items:[
  ["Vielen Dank!", "Grazie mille!", "Vielen Dank für Ihre Hilfe!", "Grazie mille per il suo aiuto!", "Varianti: Danke schön, Danke sehr.", "grazie mille ringraziare"],
@@ -53,14 +60,14 @@ var CATEGORIES = [
  ["Guten Appetit!", "Buon appetito!", "Guten Appetit! — Danke, gleichfalls!", "Buon appetito! — Grazie, altrettanto!", "Gleichfalls = altrettanto.", "buon appetito mangiare"],
  ["Ich vertraue dir.", "Mi fido di te.", "Ich vertraue dir damit.", "Mi fido di te per questa cosa.", "Vertrauen = fidarsi di una persona o di una sua capacità.", "fidarsi fiducia affidabilità"],
  ["Du kannst dich auf mich verlassen.", "Puoi contare su di me.", "Du kannst dich darauf verlassen, dass ich es rechtzeitig fertig mache.", "Puoi contare su di me per finirlo in tempo.", "Sich verlassen auf = contare su qualcuno o su qualcosa.", "contare su affidarsi fiducia"],
- ["Ich verzeihe dir.", "Ti perdono.", "Es ist okay, ich verzeihe dir.", "Va bene, ti perdono.", "Vergeben = perdonare qualcuno per qualcosa.", "perdonare perdono rancore"],
+ ["Ich verzeihe dir.", "Ti perdono.", "Es ist okay, ich verzeihe dir.", "Va bene, ti perdono.", "Verzeihen = perdonare qualcuno per qualcosa.", "perdonare perdono rancore"],
  ["Ich bin hier, um dich zu unterstützen.", "Sono qui per sostenerti.", "Ich bin hier, um dich dabei zu unterstützen.", "Sono qui per sostenerti in questo momento.", "Unterstützen = sostenere emotivamente o concretamente.", "sostenere aiuto appoggio"],
  ["Das nervt mich.", "Mi dà fastidio.", "Es nervt mich, wenn Leute zu spät kommen.", "Mi dà fastidio quando le persone arrivano tardi.", "Nerven = dare fastidio o irritare.", "fastidio irritare seccare"],
  ["Ich fühle mich unwohl.", "Mi sento a disagio.", "Ich fühlte mich unwohl, als ich diesen Fehler gemacht habe.", "Mi sono sentito a disagio quando ho fatto quell'errore.", "Unwohl fühlen = sentirsi a disagio o in imbarazzo.", "imbarazzo disagio vergogna"],
- ["Ich vertraue dir.", "Mi fido di te.", "Ich vertraue dir damit.", "Mi fido di te per questa cosa.", "Vertrauen = fidarsi di una persona o di una sua capacità.", "fidarsi fiducia affidabilità"],
- ["Du kannst dich auf mich verlassen.", "Puoi contare su di me.", "Du kannst dich darauf verlassen, dass ich es rechtzeitig fertig mache.", "Puoi contare su di me per finirlo in tempo.", "Sich verlassen auf = contare su qualcuno o su qualcosa.", "contare su affidarsi fiducia"],
- ["Ich möchte mich entschuldigen.", "Voglio scusarmi.", "Ich möchte mich dafür entschuldigen, dass ich zu spät bin.", "Voglio scusarmi per il ritardo.", "Sich entschuldigen = scusarsi formalmente.", "scusarsi formale ritardo"],
- ["Ich bin hier, um dich zu unterstützen.", "Sono qui per sostenerti.", "Ich bin hier, um dich dabei zu unterstützen.", "Sono qui per sostenerti in questo momento.", "Unterstützen = sostenere emotivamente o concretamente.", "sostenere aiuto appoggio"],
+ ["Danke, gleichfalls!", "Grazie, altrettanto!", "Schönes Wochenende! — Danke, gleichfalls!", "Buon fine settimana! — Grazie, altrettanto!", "", "altrettanto risposta"],
+ ["Ich bin stolz auf dich.", "Sono fiero di te.", "Ich bin stolz auf dich, du hast es geschafft!", "Sono fiero di te, ce l'hai fatta!", "Stolz sein auf + accusativo.", "orgoglio fiero"],
+ ["Ich schulde dir etwas.", "Ti devo un favore.", "Danke fürs Fahren. Ich schulde dir etwas.", "Grazie del passaggio. Ti devo un favore.", "", "debito favore"],
+ ["Kopf hoch!", "Su con la vita! / Coraggio!", "Kopf hoch, das wird schon wieder!", "Coraggio, si sistemerà!", "Informale. Alla lettera: testa alta.", "consolare coraggio"]
 ]},
 { id:"proporre", title:"Organizzarsi e proporre", items:[
  ["Hast du Lust, … zu …?", "Ti va di…?", "Hast du Lust, ins Kino zu gehen?", "Ti va di andare al cinema?", "Dopo la virgola si usa zu + infinito.", "ti va voglia proporre invito"],
@@ -76,12 +83,10 @@ var CATEGORIES = [
  ["Lass uns den Termin verschieben.", "Riprogrammiamo l'appuntamento.", "Lass uns auf Donnerstag verschieben.", "Riprogrammiamo per giovedì.", "Verschieben = cambiare data o ora di un impegno.", "riprogrammare cambiare data appuntamento"],
  ["Kannst du das bestätigen?", "Puoi confermarlo?", "Kannst du die Uhrzeit bestätigen?", "Puoi confermare l'orario?", "Bestätigen = confermare un dettaglio o una decisione.", "confermare conferma dettaglio"],
  ["Lass uns einen Kompromiss finden.", "Troviamo un compromesso.", "Lass uns einen Kompromiss finden, der für uns beide funktioniert.", "Troviamo un compromesso che vada bene per entrambi.", "Kompromiss finden = trovare una soluzione intermedia.", "compromesso soluzione accordo"],
- ["Lass uns einen Tisch reservieren.", "Prenotiamo un tavolo.", "Lass uns für Freitagabend einen Tisch reservieren.", "Prenotiamo un tavolo per venerdì sera.", "Reservieren = prenotare, spesso ristorante, hotel o viaggio.", "prenotare riservare tavolo hotel"],
- ["Ich muss es absagen.", "Devo annullarlo.", "Ich muss meinen Termin absagen.", "Devo annullare il mio appuntamento.", "Absagen = annullare un impegno o una prenotazione.", "annullare cancellare appuntamento prenotazione"],
- ["Können wir es verschieben?", "Possiamo rimandarlo?", "Können wir das Treffen auf nächste Woche verschieben?", "Possiamo rimandare la riunione alla prossima settimana?", "Verschieben = rimandare a un momento successivo.", "rimandare posticipare riunione"],
- ["Lass uns den Termin verschieben.", "Riprogrammiamo l'appuntamento.", "Lass uns auf Donnerstag verschieben.", "Riprogrammiamo per giovedì.", "Verschieben = cambiare data o ora di un impegno.", "riprogrammare cambiare data appuntamento"],
- ["Kannst du das bestätigen?", "Puoi confermarlo?", "Kannst du die Uhrzeit bestätigen?", "Puoi confermare l'orario?", "Bestätigen = confermare un dettaglio o una decisione.", "confermare conferma dettaglio"],
- ["Lass uns einen Kompromiss finden.", "Troviamo un compromesso.", "Lass uns einen Kompromiss finden, der für uns beide funktioniert.", "Troviamo un compromesso che vada bene per entrambi.", "Kompromiss finden = trovare una soluzione intermedia.", "compromesso soluzione accordo"]
+ ["Was machen wir?", "Che cosa facciamo?", "Es regnet. Was machen wir jetzt?", "Piove. Che cosa facciamo adesso?", "", "cosa facciamo programma"],
+ ["Treffen wir uns in der Mitte?", "Ci incontriamo a metà strada?", "Treffen wir uns in der Mitte? Das ist für beide einfacher.", "Ci incontriamo a metà strada? È più comodo per entrambi.", "", "metà strada incontrarsi"],
+ ["Ich schreibe dir.", "Ti scrivo.", "Ich schreibe dir, wenn ich da bin.", "Ti scrivo quando arrivo.", "Per un messaggio: Ich schicke dir eine Nachricht.", "scrivere messaggio"],
+ ["Ich sage dir Bescheid.", "Ti faccio sapere.", "Ich sage dir morgen Bescheid.", "Ti faccio sapere domani.", "Bescheid sagen = far sapere, avvisare.", "far sapere avvisare"]
 ]},
 { id:"accettare", title:"Accettare e rifiutare", items:[
  ["Gern!", "Volentieri!", "Kommst du mit? — Gern!", "Vieni? — Volentieri!", "", "volentieri accettare sì"],
@@ -94,7 +99,11 @@ var CATEGORIES = [
  ["Ich lehne das ab.", "Lo rifiuto.", "Ich lehne es ab, diese Ausrede zu akzeptieren.", "Rifiuto di accettare quella scusa.", "Ablehnen = rifiutare in modo deciso.", "rifiutare rifiuto rifiuto deciso"],
  ["Ich würde lieber ablehnen.", "Preferirei declinare.", "Ich würde lieber die Einladung ablehnen.", "Preferirei declinare l'invito.", "Ablehnen = rifiutare in modo cortese.", "declinare rifiutare cortese invito"],
  ["Ich akzeptiere deine Entschuldigung.", "Accetto le tue scuse.", "Ich akzeptiere deine Entschuldigung, aber bitte sei beim nächsten Mal vorsichtig.", "Accetto le tue scuse, ma per favore fai attenzione la prossima volta.", "Eine Entschuldigung akzeptieren = accettare le scuse di qualcuno.", "accettare scuse perdonare"],
- ["Ich möchte mich entschuldigen.", "Voglio scusarmi.", "Ich möchte mich dafür entschuldigen, dass ich zu spät bin.", "Voglio scusarmi per il ritardo.", "Sich entschuldigen = scusarsi formalmente.", "scusarsi formale ritardo"]
+ ["Ich möchte mich entschuldigen.", "Voglio scusarmi.", "Ich möchte mich dafür entschuldigen, dass ich zu spät bin.", "Voglio scusarmi per il ritardo.", "Sich entschuldigen = scusarsi formalmente.", "scusarsi formale ritardo"],
+ ["Ich bin dabei!", "Ci sto!", "Grillen am Samstag? Ich bin dabei!", "Grigliata sabato? Ci sto!", "Informale.", "ci sto accettare"],
+ ["Abgemacht!", "Affare fatto! / D'accordo!", "Um acht am Bahnhof? Abgemacht!", "Alle otto in stazione? D'accordo!", "", "d'accordo affare fatto"],
+ ["Nein, danke.", "No, grazie.", "Noch etwas Kaffee? — Nein, danke.", "Ancora caffè? — No, grazie.", "", "rifiutare no grazie"],
+ ["Das geht klar.", "Va bene. / Si può fare.", "Samstag um neun? Das geht klar.", "Sabato alle nove? Si può fare.", "Informale.", "va bene si può fare"]
 ]},
 { id:"futuro", title:"Progetti e futuro", items:[
  ["Ich habe vor, … zu …", "Ho intenzione di…", "Ich habe vor, im Sommer nach Berlin zu fahren.", "Ho intenzione di andare a Berlino in estate.", "Vorhaben è separabile. Per il futuro si usa spesso il presente con un'indicazione di tempo.", "intenzione progetto futuro vorhaben"],
@@ -107,8 +116,12 @@ var CATEGORIES = [
  ["Ich möchte mich bewerben.", "Voglio candidarmi.", "Ich möchte mich für diese Stelle bewerben.", "Voglio candidarmi per questa posizione.", "Sich bewerben um = candidarsi per qualcosa.", "candidarsi domanda lavoro posizione"],
  ["Ich hoffe, es zu erreichen.", "Spero di raggiungerlo.", "Ich hoffe, meine Ziele dieses Jahr zu erreichen.", "Spero di raggiungere i miei obiettivi quest'anno.", "Erreichen = raggiungere un obiettivo o un risultato.", "raggiungere obiettivo risultato successo"],
  ["Ich möchte Erfolg haben.", "Voglio avere successo.", "Ich möchte in meiner Karriere Erfolg haben.", "Voglio avere successo nella mia carriera.", "Erfolg haben = avere successo.", "riuscire successo carriera"],
- ["Ich will nicht scheitern.", "Non voglio fallire.", "Ich will diese Prüfung nicht verlieren.", "Non voglio fallire questo esame.", "Scheitern = fallire o non riuscire.", "fallire non riuscire esame"],
- ["Ich will aufhören.", "Voglio smettere.", "Ich will mit dem Rauchen aufhören.", "Voglio smettere di fumare.", "Aufhören mit = smettere di fare qualcosa.", "smettere lasciare fumare lavoro"]
+ ["Ich will nicht scheitern.", "Non voglio fallire.", "Ich will bei dieser Prüfung nicht scheitern.", "Non voglio fallire questo esame.", "Scheitern = fallire o non riuscire.", "fallire non riuscire esame"],
+ ["Ich will aufhören.", "Voglio smettere.", "Ich will mit dem Rauchen aufhören.", "Voglio smettere di fumare.", "Aufhören mit = smettere di fare qualcosa.", "smettere lasciare fumare lavoro"],
+ ["Wenn alles klappt, …", "Se tutto va bene, …", "Wenn alles klappt, ziehen wir im Juni um.", "Se tutto va bene, ci trasferiamo a giugno.", "Klappen = andare bene, funzionare.", "se tutto va bene"],
+ ["Beim nächsten Mal…", "La prossima volta…", "Beim nächsten Mal reserviere ich früher.", "La prossima volta prenoto prima.", "", "prossima volta"],
+ ["Ich werde…", "Farò… (futuro)", "Ich werde dich morgen anrufen.", "Ti chiamerò domani.", "Per i piani vicini basta il presente; werden serve per promesse e previsioni.", "futuro werden promessa"],
+ ["Ich möchte … lernen.", "Vorrei imparare…", "Ich möchte Gitarre spielen lernen.", "Vorrei imparare a suonare la chitarra.", "", "imparare vorrei"]
 ]},
 { id:"gusti", title:"Gusti ed emozioni", items:[
  ["Ich fühle mich…", "Mi sento…", "Ich fühle mich müde.", "Mi sento stanco.", "", "sentirsi stanco sensazioni"],
@@ -120,12 +133,16 @@ var CATEGORIES = [
  ["Ich bin müde.", "Sono stanco.", "Ich bin sehr müde, ich gehe schlafen.", "Sono molto stanco, vado a dormire.", "", "stanco stanchezza sonno"],
  ["Ich bin nervös.", "Sono nervoso / agitato.", "Vor der Prüfung bin ich immer nervös.", "Prima dell'esame sono sempre agitato.", "", "nervoso agitato ansia"],
  ["Ich langweile mich.", "Mi annoio.", "Ich langweile mich zu Hause.", "Mi annoio a casa.", "Verbo riflessivo: sich langweilen.", "annoiare noia riflessivo"],
- ["Das gefällt mir wirklich.", "Mi piace davvero.", "Ich genieße es wirklich, Zeit mit Freunden zu verbringen.", "Mi piace davvero passare del tempo con gli amici.", "Genießen = godersi o divertirsi con qualcosa.", "godersi divertirsi piacere"],
+ ["Ich genieße es wirklich.", "Mi piace davvero.", "Ich genieße es wirklich, Zeit mit Freunden zu verbringen.", "Mi piace davvero passare del tempo con gli amici.", "Genießen = godersi o divertirsi con qualcosa.", "godersi divertirsi piacere"],
  ["Ich schätze deine Hilfe.", "Apprezzo il tuo aiuto.", "Ich schätze deine Hilfe dabei.", "Apprezzo il tuo aiuto con questo.", "Schätzen = apprezzare o essere grato.", "apprezzare grato aiuto"],
  ["Du fehlst mir.", "Mi manchi.", "Du fehlst mir, wenn du weg bist.", "Mi manchi quando sei via.", "Fehlen = sentire la mancanza di qualcuno o qualcosa.", "mancare mancanza sentire"],
- ["Es tut mir leid.", "Me ne pento.", "Ich bedauere, nicht härter gelernt zu haben.", "Mi pento di non aver studiato di più.", "Bedauren = pentirsi di qualcosa.", "pentirsi rimpianto rammarico"],
+ ["Ich bedauere es.", "Me ne pento.", "Ich bedauere, nicht härter gelernt zu haben.", "Mi pento di non aver studiato di più.", "Bedauern = pentirsi di qualcosa.", "pentirsi rimpianto rammarico"],
  ["Ich bleibe lieber zu Hause.", "Preferisco restare a casa.", "Ich bleibe heute Abend lieber zu Hause.", "Preferisco restare a casa stasera.", "Lieber = preferire una cosa a un'altra.", "preferire scelta preferenza"],
- ["Ich versuche, es zu vermeiden.", "Cerco di evitarlo.", "Ich versuche, morgens den Verkehr zu vermeiden.", "Cerco di evitare il traffico al mattino.", "Vermeiden = evitare o sfuggire a qualcosa.", "evitare sfuggire traffico"]
+ ["Ich versuche, es zu vermeiden.", "Cerco di evitarlo.", "Ich versuche, morgens den Verkehr zu vermeiden.", "Cerco di evitare il traffico al mattino.", "Vermeiden = evitare o sfuggire a qualcosa.", "evitare sfuggire traffico"],
+ ["Ich kann … nicht leiden.", "Non sopporto…", "Ich kann lange Warteschlangen nicht leiden.", "Non sopporto le lunghe file.", "Anche: Ich kann … nicht ausstehen.", "non sopportare detestare"],
+ ["Ich bin begeistert von…", "Sono entusiasta di…", "Ich bin begeistert von dem Konzert.", "Sono entusiasta del concerto.", "", "entusiasta adorare"],
+ ["Ich habe gute / schlechte Laune.", "Sono di buon / cattivo umore.", "Ich habe heute richtig gute Laune.", "Oggi sono proprio di buon umore.", "", "umore"],
+ ["Ich bin überrascht.", "Sono sorpreso.", "Ich bin positiv überrascht.", "Sono piacevolmente sorpreso.", "", "sorpresa sorpreso"]
 ]},
 { id:"opinioni", title:"Opinioni, dubbi e decisioni", items:[
  ["Ich glaube, dass…", "Penso che… / Credo che…", "Ich glaube, dass es regnet.", "Credo che piova.", "Dopo dass il verbo va in fondo alla frase.", "pensare credere opinione dass"],
@@ -143,7 +160,11 @@ var CATEGORIES = [
  ["Ich kann mich nicht entscheiden.", "Non riesco a decidere.", "Ich kann mich zwischen diesen beiden nicht entscheiden.", "Non riesco a scegliere tra questi due.", "Sich entscheiden = scegliere tra più opzioni.", "scegliere scelta opzione"],
  ["Ich bezweifle das.", "Ne dubito.", "Ich bezweifle, dass es funktioniert.", "Dubito che funzioni.", "Bezweifeln = dubitare o avere perplessità.", "dubitare dubbio perplessità"],
  ["Mir ist gerade aufgefallen.", "Mi sono appena accorto.", "Mir ist gerade aufgefallen, dass ich meine Schlüssel vergessen habe.", "Mi sono appena accorto che ho dimenticato le chiavi.", "Auffallen = accorgersi o rendersi conto.", "accorgersi rendersi conto capire"],
- ["Ich muss zugeben.", "Devo ammettere.", "Ich muss zugeben, dass ich mich geirrt habe.", "Devo ammettere che avevo torto.", "Zugeben = ammettere o riconoscere qualcosa.", "ammettere riconoscere errore"]
+ ["Ich muss zugeben.", "Devo ammettere.", "Ich muss zugeben, dass ich mich geirrt habe.", "Devo ammettere che avevo torto.", "Zugeben = ammettere o riconoscere qualcosa.", "ammettere riconoscere errore"],
+ ["Ich finde, dass…", "Trovo che… / Secondo me…", "Ich finde, dass das eine gute Idee ist.", "Trovo che sia una buona idea.", "Dopo dass il verbo va in fondo.", "trovo che opinione"],
+ ["Ich bin hin- und hergerissen.", "Sono indeciso / combattuto.", "Ich bin hin- und hergerissen zwischen den beiden Jobs.", "Sono indeciso tra i due lavori.", "", "indeciso dubbio"],
+ ["Da ist was dran.", "C'è del vero in questo.", "Da ist was dran. Daran habe ich nicht gedacht.", "C'è del vero. Non ci avevo pensato.", "Informale.", "c'è del vero ragione"],
+ ["Ich bin nicht überzeugt.", "Non sono convinto.", "Ich bin nicht überzeugt, dass das funktioniert.", "Non sono convinto che funzioni.", "", "convinto dubbio"]
 ]},
 { id:"bisogni", title:"Volere e avere bisogno", items:[
  ["Ich brauche…", "Ho bisogno di…", "Ich brauche Hilfe.", "Ho bisogno di aiuto.", "Brauchen vuole l'accusativo.", "bisogno servire occorrere"],
@@ -153,11 +174,15 @@ var CATEGORIES = [
  ["Ich darf nicht…", "Non posso / Non mi è permesso…", "Hier darf man nicht rauchen.", "Qui non si può fumare.", "Dürfen = avere il permesso; können = essere in grado.", "permesso vietato non posso"],
  ["Ich kann…", "Posso… / So…", "Ich kann gut schwimmen.", "So nuotare bene.", "Können = potere e sapere fare qualcosa.", "sapere potere abilità"],
  ["Kannst du es mit mir teilen?", "Puoi condividerlo con me?", "Kannst du das Dokument mit mir teilen?", "Puoi condividere il documento con me?", "Teilen = condividere o dividere qualcosa.", "condividere dividere documento"],
- ["Ich kann dir helfen.", "Posso aiutarti.", "Ich kann dir helfen, wenn du es brauchst.", "Posso aiutarti se ne hai bisogno.", "Anbieten = offrire o proporre qualcosa.", "offrire proporre aiuto"],
+ ["Ich kann dir Hilfe anbieten.", "Posso offrirti aiuto.", "Ich kann dir Hilfe anbieten, wenn du sie brauchst.", "Posso offrirti aiuto se ne hai bisogno.", "Anbieten = offrire o proporre qualcosa.", "offrire proporre aiuto"],
  ["Kannst du es bereitstellen?", "Puoi fornirlo?", "Kannst du die Details bereitstellen?", "Puoi fornire i dettagli?", "Bereitstellen = fornire o mettere a disposizione qualcosa.", "fornire dare dettagli necessario"],
  ["Darf ich deinen Stift leihen?", "Posso prendere in prestito la tua penna?", "Darf ich dein Ladegerät leihen?", "Posso prendere in prestito il tuo caricabatterie?", "Leihen = prendere in prestito qualcosa.", "prendere in prestito prestito caricabatterie"],
  ["Kannst du mir zehn Euro leihen?", "Puoi prestarmi dieci euro?", "Kannst du mir deinen Regenschirm leihen?", "Puoi prestarmi il tuo ombrello?", "Leihen = dare in prestito qualcosa.", "prestare prestito ombrello"],
- ["Ich muss es lösen.", "Devo risolverlo.", "Ich muss dieses Problem lösen.", "Devo risolvere questo problema.", "Lösen = risolvere o trovare una soluzione.", "risolvere soluzione problema"]
+ ["Ich muss es lösen.", "Devo risolverlo.", "Ich muss dieses Problem lösen.", "Devo risolvere questo problema.", "Lösen = risolvere o trovare una soluzione.", "risolvere soluzione problema"],
+ ["Ich habe Lust auf…", "Ho voglia di…", "Ich habe Lust auf Pizza.", "Ho voglia di pizza.", "Lust haben auf + accusativo.", "voglia desiderio"],
+ ["Der Akku ist fast leer.", "La batteria è quasi scarica.", "Mein Akku ist fast leer. Hast du ein Ladegerät?", "La mia batteria è quasi scarica. Hai un caricabatterie?", "", "batteria scarica"],
+ ["Ich würde gern wissen, …", "Vorrei sapere…", "Ich würde gern wissen, wann der Zug fährt.", "Vorrei sapere quando parte il treno.", "Dopo la parola interrogativa il verbo va in fondo.", "vorrei sapere informazione"],
+ ["Es wäre nett, wenn du…", "Sarebbe gentile se tu…", "Es wäre nett, wenn du mich zurückrufen könntest.", "Sarebbe gentile se potessi richiamarmi.", "", "gentile richiesta"]
 ]},
 { id:"passato", title:"Raccontare il passato", items:[
  ["Ich bin … gewesen.", "Sono stato…", "Ich bin gestern im Kino gewesen.", "Ieri sono stato al cinema.", "Nel parlato si dice spesso anche: Ich war im Kino.", "stato essere passato gewesen war"],
@@ -169,7 +194,11 @@ var CATEGORIES = [
  ["Es war schön.", "È stato bello.", "Der Urlaub war wirklich schön.", "La vacanza è stata proprio bella.", "War = passato di sein, molto usato nel parlato.", "bello stato passato vacanza"],
  ["Ich habe… getroffen.", "Ho incontrato…", "Gestern habe ich Anna getroffen.", "Ieri ho incontrato Anna.", "treffen - traf - getroffen.", "incontrato incontrare passato"],
  ["Ich bin aufgestanden.", "Mi sono alzato.", "Ich bin um sieben Uhr aufgestanden.", "Mi sono alzato alle sette.", "Con i verbi separabili il ge- va in mezzo: auf-ge-standen.", "alzato alzarsi passato"],
- ["Ich habe angerufen.", "Ho telefonato.", "Ich habe dich gestern angerufen.", "Ti ho telefonato ieri.", "an-ge-rufen: il ge- va in mezzo nei verbi separabili.", "telefonato chiamato passato"]
+ ["Ich habe angerufen.", "Ho telefonato.", "Ich habe dich gestern angerufen.", "Ti ho telefonato ieri.", "an-ge-rufen: il ge- va in mezzo nei verbi separabili.", "telefonato chiamato passato"],
+ ["Ich habe dich lange nicht gesehen.", "Non ti vedo da molto.", "Ich habe dich seit Jahren nicht gesehen!", "Non ti vedo da anni!", "", "da molto tempo"],
+ ["Als Kind…", "Da bambino…", "Als Kind habe ich am Meer gewohnt.", "Da bambino abitavo al mare.", "Als = quando, per un fatto o un periodo del passato.", "infanzia bambino"],
+ ["Ich habe gerade … gemacht.", "Ho appena…", "Ich habe gerade meine Arbeit beendet.", "Ho appena finito il lavoro.", "Gerade = appena, in questo momento.", "appena"],
+ ["vor drei Jahren", "tre anni fa", "Ich bin vor drei Jahren hierhergezogen.", "Mi sono trasferito qui tre anni fa.", "Vor + dativo = fa.", "fa tempo"]
 ]},
 { id:"routine", title:"Routine e cambiamenti", items:[
  ["Ich frühstücke um acht.", "Faccio colazione alle otto.", "Ich frühstücke immer um acht Uhr.", "Faccio sempre colazione alle otto.", "", "colazione mattina"],
@@ -180,7 +209,11 @@ var CATEGORIES = [
  ["Ich dusche jeden Morgen.", "Faccio la doccia ogni mattina.", "Ich dusche kurz und frühstücke dann.", "Faccio una doccia veloce e poi colazione.", "", "doccia lavarsi mattina"],
  ["Ich koche zu Hause.", "Cucino a casa.", "Am Wochenende koche ich gern.", "Nel fine settimana cucino volentieri.", "", "cucinare cucina casa"],
  ["Ich lese jeden Abend.", "Leggo ogni sera.", "Ich lese jeden Abend eine halbe Stunde.", "Leggo ogni sera mezz'ora.", "", "leggere libro sera"],
- ["Ich gehe einkaufen.", "Vado a fare la spesa.", "Heute Nachmittag gehe ich einkaufen.", "Oggi pomeriggio vado a fare la spesa.", "Einkaufen gehen = andare a fare spese.", "spesa fare la spesa"]
+ ["Ich gehe einkaufen.", "Vado a fare la spesa.", "Heute Nachmittag gehe ich einkaufen.", "Oggi pomeriggio vado a fare la spesa.", "Einkaufen gehen = andare a fare spese.", "spesa fare la spesa"],
+ ["Ich bin ein Frühaufsteher.", "Sono mattiniero.", "Ich bin ein Frühaufsteher. Ich stehe um fünf auf.", "Sono mattiniero. Mi alzo alle cinque.", "", "mattiniero presto"],
+ ["Ich bin eine Nachteule.", "Sono un nottambulo.", "Ich bin eine Nachteule und gehe spät ins Bett.", "Sono un nottambulo e vado a letto tardi.", "", "nottambulo tardi"],
+ ["Ich pendle nach…", "Faccio il pendolare fino a…", "Ich pendle jeden Tag nach München.", "Faccio il pendolare ogni giorno fino a Monaco.", "", "pendolare lavoro"],
+ ["Ich mache Sport.", "Faccio sport.", "Ich mache dreimal pro Woche Sport.", "Faccio sport tre volte a settimana.", "", "sport allenarsi"]
 ]},
 { id:"provare", title:"Provare e riuscire", items:[
  ["Ich versuche…", "Cerco di… / Provo a…", "Ich versuche, jeden Tag Deutsch zu lernen.", "Cerco di studiare tedesco ogni giorno.", "Dopo versuchen: zu + infinito.", "provare cercare di tentare"],
@@ -189,12 +222,12 @@ var CATEGORIES = [
  ["Ich übe jeden Tag.", "Mi esercito ogni giorno.", "Ich übe jeden Tag zehn Minuten.", "Mi esercito ogni giorno dieci minuti.", "", "esercitarsi allenarsi praticare"],
  ["Ich verstehe schon etwas.", "Qualcosa capisco già.", "Ich verstehe schon etwas, aber ich spreche noch wenig.", "Qualcosa capisco già, ma parlo ancora poco.", "", "capire già qualcosa"],
  ["Ich werde besser.", "Sto migliorando.", "Mein Deutsch wird langsam besser.", "Il mio tedesco sta lentamente migliorando.", "Werden + aggettivo = diventare.", "migliorare meglio"],
- ["Ich übe jeden Tag.", "Mi esercito ogni giorno.", "Ich übe jeden Tag, Englisch zu sprechen.", "Mi esercito a parlare inglese ogni giorno.", "Üben = esercitarsi o allenarsi.", "esercitarsi allenarsi pratica"],
- ["Ich möchte mich verbessern.", "Voglio migliorare.", "Ich möchte mein Englisch verbessern.", "Voglio migliorare il mio inglese.", "Verbessern = migliorare o perfezionare.", "migliorare perfezionare inglese"],
- ["Ich habe es geschafft.", "Ce l'ho fatta.", "Ich habe es geschafft, es rechtzeitig zu beenden.", "Sono riuscito a finirlo in tempo.", "Schaffen = riuscire a fare qualcosa.", "riuscire fare completare"],
- ["Ich gebe nicht auf.", "Non mollo.", "Ich gebe bei dem nicht auf.", "Non mollo su questo.", "Aufgeben = rinunciare o mollare.", "rinunciare mollare arrendersi"],
+ ["Ich möchte mich verbessern.", "Voglio migliorare.", "Ich möchte mein Deutsch verbessern.", "Voglio migliorare il mio tedesco.", "Verbessern = migliorare o perfezionare.", "migliorare perfezionare tedesco"],
  ["Ich versuche es weiter.", "Continuo a provare.", "Ich versuche es weiter, bis ich es schaffe.", "Continuo a provare finché non ci riesco.", "Weiter versuchen = continuare a provare.", "continuare provare insistere"],
- ["Ich möchte mich entschuldigen.", "Voglio scusarmi.", "Ich möchte mich dafür entschuldigen, dass ich zu spät bin.", "Voglio scusarmi per il ritardo.", "Sich entschuldigen = scusarsi formalmente.", "scusarsi formale ritardo"]
+ ["Ich habe Schwierigkeiten, … zu …", "Ho difficoltà a…", "Ich habe Schwierigkeiten, die Datei zu öffnen.", "Ho difficoltà ad aprire il file.", "", "difficoltà problema"],
+ ["Ich probiere es mal.", "Ci provo.", "Ich habe es noch nie gemacht, aber ich probiere es mal.", "Non l'ho mai fatto, ma ci provo.", "Probieren = provare, e anche assaggiare.", "provare tentare"],
+ ["Ich gewöhne mich daran.", "Ci sto facendo l'abitudine.", "Am Anfang war es schwer, aber ich gewöhne mich daran.", "All'inizio era difficile, ma ci sto facendo l'abitudine.", "Sich gewöhnen an + accusativo.", "abituarsi abitudine"],
+ ["Es hat eine Weile gedauert.", "Ci è voluto un po'.", "Es hat eine Weile gedauert, bis ich es verstanden habe.", "Ci è voluto un po' prima che lo capissi.", "", "volerci tempo"]
 ]},
 { id:"aiuto", title:"Chiedere e offrire aiuto", items:[
  ["Können Sie mir helfen?", "Può aiutarmi?", "Entschuldigung, können Sie mir helfen?", "Scusi, può aiutarmi?", "Con sconosciuti e in contesti formali si usa Sie.", "aiutare aiuto formale"],
@@ -211,7 +244,11 @@ var CATEGORIES = [
  ["Lass mich das prüfen.", "Fammi controllare.", "Lass mich den Zeitplan prüfen.", "Fammi controllare il programma.", "Prüfen = controllare o verificare.", "controllare verificare programma"],
  ["Vergiss nicht, mich daran zu erinnern.", "Non dimenticare di ricordarmelo.", "Vergiss nicht, mich an das Treffen zu erinnern.", "Non dimenticare di ricordarmi della riunione.", "Erinnern = ricordare a qualcuno qualcosa.", "ricordare ricordare a qualcuno riunione"],
  ["Ich möchte dich warnen.", "Voglio avvisarti.", "Ich möchte dich vor dem Verkehr warnen.", "Voglio avvisarti del traffico.", "Warnen = avvisare o mettere in guardia.", "avvisare mettere in guardia traffico"],
- ["Das empfehle ich.", "Lo consiglio.", "Ich empfehle dieses Restaurant.", "Consiglio questo ristorante.", "Empfehlen = consigliare o suggerire.", "consigliare suggerire ristorante"]
+ ["Das empfehle ich.", "Lo consiglio.", "Ich empfehle dieses Restaurant.", "Consiglio questo ristorante.", "Empfehlen = consigliare o suggerire.", "consigliare suggerire ristorante"],
+ ["Brauchst du Hilfe?", "Ti serve aiuto?", "Brauchst du Hilfe mit der Tasche?", "Ti serve aiuto con la borsa?", "", "aiuto offrire"],
+ ["Ich helfe dir gern.", "Ti aiuto volentieri.", "Ich helfe dir gern beim Umzug.", "Ti aiuto volentieri con il trasloco.", "Helfen vuole il dativo: dir, ihm, ihr.", "aiutare volentieri dativo"],
+ ["Könntest du mir einen Gefallen tun?", "Potresti farmi un favore?", "Könntest du mir einen Gefallen tun? Ich brauche eine Mitfahrgelegenheit.", "Potresti farmi un favore? Mi serve un passaggio.", "", "favore chiedere"],
+ ["Ich fahre dich hin.", "Ti accompagno in macchina.", "Ich fahre dich zum Bahnhof.", "Ti accompagno in macchina alla stazione.", "", "passaggio macchina accompagnare"]
 ]},
 { id:"viaggi", title:"Spostamenti e tempo", items:[
  ["Wo ist der Bahnhof?", "Dov'è la stazione?", "Entschuldigung, wo ist der Bahnhof?", "Scusi, dov'è la stazione?", "Bahnhof è maschile: der Bahnhof.", "stazione dove treno"],
@@ -233,7 +270,12 @@ var CATEGORIES = [
  ["Muss ich diese Fahrkarte entwerten?", "Devo convalidare questo biglietto?", "Muss ich diese Fahrkarte vor der Fahrt entwerten?", "Devo convalidare questo biglietto prima del viaggio?", "Eine Fahrkarte entwerten = convalidare un biglietto.", "convalidare convalida timbrare biglietto viaggio treno autobus"],
  ["Gilt diese Fahrkarte auch im Bus?", "Questo biglietto vale anche sull'autobus?", "Gilt diese Fahrkarte auch im Bus oder nur in der U-Bahn?", "Questo biglietto vale anche sull'autobus o solo sulla metropolitana?", "Gelten = essere valido, valere: die Fahrkarte gilt.", "valido validità vale biglietto autobus metro metropolitana"],
  ["Wann fährt der letzte Zug?", "Quando parte l'ultimo treno?", "Wann fährt der letzte Zug zurück in die Innenstadt?", "Quando parte l'ultimo treno per tornare in centro?", "Der letzte Zug = l'ultimo treno. Innenstadt = centro città.", "ultimo ultima treno corsa ritorno tornare notte orario"],
- ["Wo kann ich meine Fahrkarte kaufen?", "Dove posso comprare il biglietto?", "Wo kann ich meine Fahrkarte kaufen? Gibt es hier einen Automaten?", "Dove posso comprare il biglietto? C'è una biglietteria automatica qui?", "Der Fahrkartenautomat = la biglietteria automatica.", "comprare acquistare acquisto biglietto biglietteria automatica distributore"]
+ ["Wo kann ich meine Fahrkarte kaufen?", "Dove posso comprare il biglietto?", "Wo kann ich meine Fahrkarte kaufen? Gibt es hier einen Automaten?", "Dove posso comprare il biglietto? C'è una biglietteria automatica qui?", "Der Fahrkartenautomat = la biglietteria automatica.", "comprare acquistare acquisto biglietto biglietteria automatica distributore"],
+ ["Ist dieser Platz frei?", "Questo posto è libero?", "Entschuldigung, ist dieser Platz frei?", "Scusi, questo posto è libero?", "", "posto libero treno"],
+ ["Wo muss ich umsteigen?", "Dove devo cambiare?", "Wo muss ich zum Flughafen umsteigen?", "Dove devo cambiare per l'aeroporto?", "", "cambiare coincidenza"],
+ ["Ist es weit von hier?", "È lontano da qui?", "Ist es weit von hier, oder kann ich zu Fuß gehen?", "È lontano da qui o posso andare a piedi?", "", "lontano distanza"],
+ ["Wir haben den Anschluss verpasst.", "Abbiamo perso la coincidenza.", "Wir haben den Anschluss in Frankfurt verpasst.", "Abbiamo perso la coincidenza a Francoforte.", "Verpassen = perdere un mezzo o un'occasione.", "coincidenza perdere treno"],
+ ["Der Zug fällt aus.", "Il treno è soppresso.", "Der Zug nach Hamburg fällt aus.", "Il treno per Amburgo è soppresso.", "Ausfallen = essere cancellato.", "soppresso cancellato"]
 ]},
 { id:"cibo", title:"Cibo e ristoranti", items:[
  ["Ich hätte gern…", "Vorrei…", "Ich hätte gern einen Kaffee.", "Vorrei un caffè.", "", "vorrei ordinare cibo bere"],
@@ -247,7 +289,11 @@ var CATEGORIES = [
  ["Was gibt es zum Frühstück?", "Che cosa c'è per colazione?", "Was gibt es heute zum Frühstück?", "Che cosa c'è oggi per colazione?", "Es gibt = c'è / ci sono.", "colazione mattina c'è"],
  ["Ein Glas Wasser, bitte.", "Un bicchiere d'acqua, per favore.", "Ein Glas Wasser und einen Kaffee, bitte.", "Un bicchiere d'acqua e un caffè, per favore.", "", "acqua bicchiere bere"],
  ["Noch ein Bier, bitte.", "Un'altra birra, per favore.", "Noch ein Bier und zwei Wasser, bitte.", "Un'altra birra e due acque, per favore.", "Noch ein = un altro.", "ancora un altro birra"],
- ["Mahlzeit!", "Buon appetito! (pausa pranzo)", "Mahlzeit! — Danke, ebenfalls!", "Buon appetito! — Grazie, altrettanto!", "Si usa soprattutto sul lavoro all'ora di pranzo.", "buon pranzo lavoro"]
+ ["Mahlzeit!", "Buon appetito! (pausa pranzo)", "Mahlzeit! — Danke, ebenfalls!", "Buon appetito! — Grazie, altrettanto!", "Si usa soprattutto sul lavoro all'ora di pranzo.", "buon pranzo lavoro"],
+ ["Ich nehme die Suppe.", "Prendo la zuppa.", "Ich nehme die Suppe und danach den Fisch.", "Prendo la zuppa e poi il pesce.", "Per ordinare.", "ordinare prendere"],
+ ["Wir möchten bestellen.", "Vorremmo ordinare.", "Wir möchten bestellen, bitte.", "Vorremmo ordinare, per favore.", "", "ordinare cameriere"],
+ ["Stimmt so!", "Tenga il resto.", "Zwanzig Euro. Stimmt so!", "Venti euro. Tenga pure il resto.", "Si dice pagando, per lasciare la mancia.", "mancia resto"],
+ ["Der Nachtisch geht aufs Haus.", "Il dolce lo offre la casa.", "Der Nachtisch geht aufs Haus.", "Il dolce lo offre la casa.", "Aufs Haus gehen = essere offerto dalla casa.", "offerto gratis"]
 ]},
 { id:"acquisti", title:"Acquisti e alloggio", items:[
  ["Wie viel kostet das?", "Quanto costa?", "Wie viel kostet diese Jacke?", "Quanto costa questa giacca?", "Al plurale: Wie viel kosten die Schuhe?", "costa prezzo quanto"],
@@ -258,7 +304,11 @@ var CATEGORIES = [
  ["Ich nehme es.", "Lo prendo.", "Die Jacke gefällt mir. Ich nehme sie.", "La giacca mi piace. La prendo.", "", "prendere comprare acquisto"],
  ["Ich schaue mich nur um.", "Sto solo dando un'occhiata.", "Danke, ich schaue mich nur um.", "Grazie, sto solo dando un'occhiata.", "", "occhiata guardare negozio"],
  ["Wann schließt das Geschäft?", "A che ora chiude il negozio?", "Wann schließt das Geschäft heute?", "A che ora chiude oggi il negozio?", "Per l'apertura: Wann öffnet…?", "apertura chiusura orari negozio"],
- ["Die Quittung, bitte.", "La ricevuta, per favore.", "Kann ich bitte die Quittung haben?", "Posso avere la ricevuta, per favore?", "Anche: der Kassenbon.", "ricevuta scontrino"]
+ ["Die Quittung, bitte.", "La ricevuta, per favore.", "Kann ich bitte die Quittung haben?", "Posso avere la ricevuta, per favore?", "Anche: der Kassenbon.", "ricevuta scontrino"],
+ ["Gibt es eine Ermäßigung?", "C'è uno sconto?", "Gibt es eine Ermäßigung für Studenten?", "C'è uno sconto per gli studenti?", "Ermäßigung = riduzione; Rabatt = sconto sul prezzo.", "sconto riduzione"],
+ ["Das ist im Angebot.", "È in offerta.", "Diese Schuhe sind im Angebot.", "Queste scarpe sono in offerta.", "", "offerta saldo"],
+ ["Kann ich es umtauschen?", "Posso cambiarlo?", "Kann ich die Hose umtauschen?", "Posso cambiare i pantaloni?", "Umtauschen = cambiare un articolo già acquistato.", "cambiare reso"],
+ ["Liefern Sie auch an diese Adresse?", "Consegnate anche a questo indirizzo?", "Liefern Sie auch an diese Adresse?", "Consegnate anche a questo indirizzo?", "", "consegna spedizione"]
 ]},
 { id:"problemi", title:"Problemi e imprevisti", items:[
  ["Ich habe mein Handy verloren.", "Ho perso il telefono.", "Ich habe mein Handy im Bus verloren.", "Ho perso il telefono sull'autobus.", "Verlieren = perdere, anche una partita.", "perso perdere telefono smarrito"],
@@ -274,8 +324,10 @@ var CATEGORIES = [
  ["Ich möchte mich beschweren.", "Voglio lamentarmi.", "Ich möchte mich über den Service beschweren.", "Voglio lamentarmi del servizio.", "Sich beschweren über = lamentarsi di qualcosa.", "lamentarsi reclamo servizio"],
  ["Kannst du es ersetzen?", "Puoi sostituirlo?", "Kannst du das kaputte Teil ersetzen?", "Puoi sostituire la parte rotta?", "Ersetzen = sostituire o cambiare qualcosa.", "sostituire cambiare parte rotta"],
  ["Kannst du es reparieren?", "Puoi ripararlo?", "Kannst du mein Fahrrad reparieren?", "Puoi riparare la mia bici?", "Reparieren = riparare o sistemare qualcosa.", "riparare sistemare bici"],
- ["Ich muss es lösen.", "Devo risolverlo.", "Ich muss dieses Problem lösen.", "Devo risolvere questo problema.", "Lösen = risolvere o trovare una soluzione.", "risolvere soluzione problema"],
- ["Ich möchte mich entschuldigen.", "Voglio scusarmi.", "Ich möchte mich dafür entschuldigen, dass ich zu spät bin.", "Voglio scusarmi per il ritardo.", "Sich entschuldigen = scusarsi formalmente.", "scusarsi formale ritardo"]
+ ["Ich habe den Zug verpasst.", "Ho perso il treno.", "Ich habe den Zug verpasst. Was soll ich tun?", "Ho perso il treno. Che cosa devo fare?", "Verpassen = perdere un mezzo; verlieren = smarrire.", "perso treno verpassen"],
+ ["Ich habe mich ausgesperrt.", "Sono rimasto chiuso fuori.", "Ich habe mich ausgesperrt. Der Schlüssel liegt drinnen.", "Sono rimasto chiuso fuori. La chiave è dentro.", "", "chiuso fuori chiave"],
+ ["Ich habe einen Platten.", "Ho una gomma a terra.", "Ich habe einen Platten. Können Sie helfen?", "Ho una gomma a terra. Può aiutarmi?", "Informale.", "gomma bucata ruota"],
+ ["Ich habe mir den Fuß verletzt.", "Mi sono fatto male al piede.", "Ich habe mir beim Fußball den Fuß verletzt.", "Mi sono fatto male al piede giocando a calcio.", "Sich verletzen: mir al dativo, la parte del corpo all'accusativo.", "farsi male"]
 ]},
 { id:"collegare", title:"Collegare le idee", items:[
  ["weil", "perché", "Ich bleibe zu Hause, weil ich müde bin.", "Resto a casa perché sono stanco.", "Dopo weil il verbo va in fondo.", "perché causa weil"],
@@ -289,7 +341,11 @@ var CATEGORIES = [
  ["obwohl", "anche se", "Ich gehe spazieren, obwohl es regnet.", "Vado a passeggio anche se piove.", "Dopo obwohl il verbo va in fondo.", "anche se nonostante obwohl"],
  ["zuerst… dann…", "prima… poi…", "Zuerst esse ich, dann gehe ich.", "Prima mangio, poi vado.", "Dopo zuerst e dann il verbo viene subito.", "prima poi sequenza"],
  ["außerdem", "inoltre", "Es ist günstig. Außerdem ist es nah.", "È economico. Inoltre è vicino.", "", "inoltre anche"],
- ["trotzdem", "comunque / lo stesso", "Es regnet, trotzdem gehe ich.", "Piove, ma io vado lo stesso.", "", "comunque lo stesso trotzdem"]
+ ["trotzdem", "comunque / lo stesso", "Es regnet, trotzdem gehe ich.", "Piove, ma io vado lo stesso.", "", "comunque lo stesso trotzdem"],
+ ["sonst", "altrimenti", "Beeil dich, sonst verpassen wir den Zug.", "Sbrigati, altrimenti perdiamo il treno.", "Dopo sonst il verbo viene subito.", "altrimenti"],
+ ["jedoch", "tuttavia", "Es ist günstig, jedoch nicht sehr gut.", "Costa poco, tuttavia non è un granché.", "", "tuttavia però"],
+ ["währenddessen", "nel frattempo", "Ich koche. Währenddessen kannst du den Tisch decken.", "Cucino io. Nel frattempo tu puoi apparecchiare.", "Dopo währenddessen il verbo viene subito.", "nel frattempo"],
+ ["sowohl … als auch …", "sia… sia…", "Sie spricht sowohl Französisch als auch Spanisch.", "Parla sia francese sia spagnolo.", "", "sia sia oltre a"]
 ]},
 { id:"phrasal", title:"Verbi separabili", items:[
  ["aufstehen", "alzarsi dal letto", "Ich stehe um sieben Uhr auf.", "Mi alzo alle sette.", "Verbo separabile: il prefisso va in fondo alla frase.", "alzarsi alzare letto mattina svegliarsi"],
@@ -313,7 +369,14 @@ var CATEGORIES = [
  ["abholen", "passare a prendere", "Ich hole dich um acht Uhr ab.", "Passo a prenderti alle otto.", "Verbo separabile: hole … ab.", "passare a prendere"],
  ["vorbeikommen", "passare (da qualcuno)", "Komm doch heute Abend vorbei!", "Passa pure stasera!", "Verbo separabile: komm … vorbei.", "passare fare un salto"],
  ["aufpassen", "fare attenzione", "Pass auf!", "Attenzione!", "Verbo separabile: pass … auf.", "attenzione stare attento"],
- ["aufhören", "smettere", "Ich höre um fünf Uhr auf zu arbeiten.", "Smetto di lavorare alle cinque.", "Si costruisce con zu + infinito.", "smettere finire"]
+ ["aufhören", "smettere", "Ich höre um fünf Uhr auf zu arbeiten.", "Smetto di lavorare alle cinque.", "Si costruisce con zu + infinito.", "smettere finire"],
+ ["zurückrufen", "richiamare", "Ich rufe dich später zurück.", "Ti richiamo più tardi.", "Verbo separabile: rufe … zurück.", "richiamare telefono"],
+ ["ausfüllen", "compilare", "Bitte füllen Sie dieses Formular aus.", "Compili questo modulo, per favore.", "Verbo separabile: füllen … aus.", "compilare modulo"],
+ ["weitermachen", "continuare", "Bitte mach weiter!", "Continua pure!", "Verbo separabile: mach … weiter.", "continuare andare avanti"],
+ ["nachschauen", "controllare / dare un'occhiata", "Ich schaue kurz nach.", "Controllo un attimo.", "Verbo separabile: schaue … nach.", "controllare verificare"],
+ ["herunterladen", "scaricare", "Ich muss die App herunterladen.", "Devo scaricare l'app.", "Verbo separabile: lade … herunter.", "scaricare download app"],
+ ["stattfinden", "avere luogo / svolgersi", "Das Konzert findet am Samstag statt.", "Il concerto si svolge sabato.", "Verbo separabile: findet … statt.", "svolgersi luogo evento"],
+ ["mitnehmen", "portare via / dare un passaggio", "Kannst du mich mitnehmen?", "Puoi darmi un passaggio?", "Verbo separabile: nimmst … mit.", "portare passaggio"]
 ]},
 { id:"idiomi-quot", title:"Commentare e conversare", items:[
  ["Das ist mir Wurst.", "Non mi importa. / Per me è uguale.", "Ob wir ins Kino oder essen gehen, das ist mir Wurst.", "Che andiamo al cinema o a mangiare, per me è uguale.", "Informale. Alla lettera: per me è una salsiccia.", "non mi importa indifferente uguale"],
@@ -324,19 +387,30 @@ var CATEGORIES = [
  ["Na ja…", "Mah… / Beh…", "Na ja, es geht so.", "Beh, così così.", "Interiezione molto comune nella conversazione.", "mah beh così così"],
  ["Genau!", "Esatto!", "Du meinst Montag? — Genau!", "Intendi lunedì? — Esatto!", "", "esatto proprio così"],
  ["Mach's gut!", "Stammi bene! / Ciao!", "Tschüss, mach's gut!", "Ciao, stammi bene!", "Informale: si dice tra amici.", "ciao stammi bene saluto"],
- ["Schönen Tag noch!", "Buona giornata!", "Schönen Tag noch! — Danke, Ihnen auch!", "Buona giornata! — Grazie, altrettanto!", "Ihnen auch = anche a Lei; dir auch = anche a te.", "buona giornata saluto"]
+ ["Schönen Tag noch!", "Buona giornata!", "Schönen Tag noch! — Danke, Ihnen auch!", "Buona giornata! — Grazie, altrettanto!", "Ihnen auch = anche a Lei; dir auch = anche a te.", "buona giornata saluto"],
+ ["Nichts für ungut.", "Senza rancore.", "Nichts für ungut, das war nicht böse gemeint.", "Senza rancore, non volevo offenderti.", "", "rancore scuse"],
+ ["Das ist doch kein Hexenwerk.", "Non è mica una cosa impossibile.", "Das ist doch kein Hexenwerk!", "Dai, non è difficilissimo!", "Alla lettera: non è stregoneria.", "facile semplice"],
+ ["Immer mit der Ruhe!", "Con calma!", "Immer mit der Ruhe, wir haben Zeit.", "Con calma, abbiamo tempo.", "", "calma"],
+ ["Du sprichst mir aus der Seele.", "Hai detto esattamente quello che penso.", "Du sprichst mir aus der Seele!", "Hai detto proprio quello che penso!", "", "d'accordo"]
 ]},
 { id:"idiomi-sit", title:"Descrivere situazioni", items:[
  ["Das ist ein Katzensprung.", "È a due passi.", "Mein Büro ist nur ein Katzensprung von hier.", "Il mio ufficio è a due passi da qui.", "Alla lettera: un salto di gatto.", "vicino due passi distanza"],
  ["Ich habe Schwein gehabt.", "Sono stato fortunato.", "Wir haben Schwein gehabt!", "Siamo stati fortunati!", "Informale. Alla lettera: ho avuto un maiale.", "fortuna fortunato"],
  ["Es regnet in Strömen.", "Piove a dirotto.", "Heute regnet es in Strömen.", "Oggi piove a dirotto.", "", "pioggia piove forte diluvio"],
  ["Ich habe die Nase voll.", "Ne ho abbastanza.", "Ich habe die Nase voll von dem Wetter.", "Ne ho abbastanza di questo tempo.", "Informale.", "stufo basta seccato"],
- ["Das ist nicht mein Bier.", "Non sono affari miei.", "Das ist nicht mein Bier.", "Non è affar mio.", "Informale.", "non mi riguarda affari miei"]
+ ["Das ist nicht mein Bier.", "Non sono affari miei.", "Das ist nicht mein Bier.", "Non è affar mio.", "Informale.", "non mi riguarda affari miei"],
+ ["aus heiterem Himmel", "all'improvviso", "Er hat mich aus heiterem Himmel angerufen.", "Mi ha chiamato all'improvviso.", "Alla lettera: da un cielo sereno.", "improvviso inaspettato"],
+ ["ein Tropfen auf den heißen Stein", "una goccia nel mare", "Meine Spende ist nur ein Tropfen auf den heißen Stein.", "La mia donazione è solo una goccia nel mare.", "Alla lettera: una goccia sulla pietra rovente.", "poco insufficiente"],
+ ["Das ist ein Kinderspiel.", "È un gioco da ragazzi.", "Die Prüfung war ein Kinderspiel.", "L'esame era un gioco da ragazzi.", "", "facile semplice"]
 ]},
 { id:"idiomi-azioni", title:"Parlare di azioni e comportamenti", items:[
  ["Das Eis brechen", "rompere il ghiaccio", "Ein Witz hat das Eis gebrochen.", "Una battuta ha rotto il ghiaccio.", "Come in italiano: espressione figurata.", "rompere il ghiaccio imbarazzo"],
  ["Auf dem Schlauch stehen", "non capire / avere un blocco", "Ich stehe heute total auf dem Schlauch.", "Oggi non ci arrivo proprio.", "Informale. Alla lettera: stare sul tubo.", "non capire bloccato"],
- ["Tomaten auf den Augen haben", "non vedere ciò che è evidente", "Du hast wohl Tomaten auf den Augen!", "Non vedi proprio ciò che hai davanti!", "Informale. Alla lettera: avere pomodori sugli occhi.", "non vedere distratto"]
+ ["Tomaten auf den Augen haben", "non vedere ciò che è evidente", "Du hast wohl Tomaten auf den Augen!", "Non vedi proprio ciò che hai davanti!", "Informale. Alla lettera: avere pomodori sugli occhi.", "non vedere distratto"],
+ ["Nägel mit Köpfen machen", "fare le cose sul serio", "Lass uns Nägel mit Köpfen machen und buchen.", "Facciamo le cose sul serio e prenotiamo.", "Alla lettera: fare chiodi con le teste.", "concretizzare decidere"],
+ ["Du nimmst mich auf den Arm.", "Mi stai prendendo in giro.", "Meinst du das ernst oder nimmst du mich auf den Arm?", "Dici sul serio o mi stai prendendo in giro?", "Informale.", "scherzare prendere in giro"],
+ ["den Nagel auf den Kopf treffen", "centrare il punto", "Du hast den Nagel auf den Kopf getroffen.", "Hai centrato il punto.", "Come in inglese: hit the nail on the head.", "centrare punto"],
+ ["die Katze aus dem Sack lassen", "lasciarsi sfuggire un segreto", "Sie hat die Katze aus dem Sack gelassen.", "Si è lasciata sfuggire il segreto.", "", "segreto rivelare"]
 ]}
 ];
 
