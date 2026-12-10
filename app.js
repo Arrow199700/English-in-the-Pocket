@@ -66,6 +66,7 @@
   var favs = new Set();
   try { JSON.parse(localStorage.getItem(LS_KEY) || "[]").forEach(function (x) { favs.add(x); }); } catch (e) {}
   var view = "all", query = "", openState = {};
+  var singlePhrasal = false;   // true se la ricerca trova 1 solo risultato e sta in Idiomi
   var sb = null, user = null;
 
   var $ = function (s) { return document.querySelector(s); };
@@ -206,6 +207,10 @@
         '<summary><span class="tile">' + s.icon + '</span><span class="ttl">' + esc(s.title) + '</span>' +
         '<span class="n">' + b.count + '</span></summary><div class="body">' + b.parts + '</div></details>';
     });
+    // Un solo risultato, deve spostare l'utente nella propria tab di appartenenza.
+    singlePhrasal = searching && view !== "fav" && total === 1 &&
+      sectionsPhrasal.indexOf(blocks[0].s) >= 0;
+    syncTabs();
     if (!total) {
       html = '<div class="empty">' + (view === "fav" && !searching
         ? "Nessuna preferita per ora. Tocca ☆ accanto a una frase per salvarla."
@@ -333,7 +338,7 @@
   $("#tab-all").addEventListener("click", function () { setView("all"); });
   $("#tab-fav").addEventListener("click", function () { setView("fav"); });
   function syncTabs() {
-    var eff = (view !== "fav" && topicOf()) ? "phrasal" : view;
+    var eff = (view !== "fav" && (topicOf() || singlePhrasal)) ? "phrasal" : view;
     ["all", "fav", "phrasal"].forEach(function (k) {
       var b = document.getElementById("tab-" + k);
       if (b) b.classList.toggle("active", eff === k);
