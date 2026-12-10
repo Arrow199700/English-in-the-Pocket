@@ -1,20 +1,26 @@
 (function () {
   "use strict";
   var LS_KEY = "english-in-the-pocket:fav";
-  var LANGS = {
-    eng: { name: "English", label: "inglese", beta: false, flag: "bandiera_eng.svg",alt: "Bandiera inglese", prefix: "",    ph: "Cerca in italiano o in inglese", voice: /^en[-_](GB|US|AU|IE)/i, lang: "en-GB" },
-    de:  { name: "Deutsch", label: "tedesco", beta: true,  flag: "bandiera_de.svg", alt: "Bandiera tedesca", prefix: "de:", ph: "Cerca in italiano o in tedesco", voice: /^de[-_](DE|AT|CH)/i,    lang: "de-DE" }
-  };
-
-  var LANG_ORDER = ["eng", "de"];
+  
+  // Le lingue arrivano dai file data_<lingua>.js (blocco META): qui non c'è niente di fisso.
   var DATA = window.LANG_DATA || {};
-  var curLang = "eng";
+  var LANGS = {};
+  Object.keys(DATA).forEach(function (c) {
+    var m = DATA[c].META || {};
+    LANGS[c] = { name: m.name || c, label: m.label || c, beta: !!m.beta, flag: m.flag || "", alt: m.alt || "",
+                 prefix: m.prefix || "", ph: m.ph || "Cerca", voice: new RegExp(m.voice || "^$", "i"), lang: m.lang || "" };
+  });
+  var LANG_ORDER = Object.keys(DATA);
+  var curLang = LANG_ORDER[0];
 
   var cats = [], all = [], sectionsMain = [], sectionsPhrasal = [];
   function loadLang(code) {
     var D = DATA[code]; if (!D) return false;
     curLang = code;
     cats = D.CATEGORIES || [];
+    var S = D.SEARCH || {};
+    STOP = BASE.stop.concat(S.stop || []);
+    WEAK = BASE.weak.concat(S.weak || []);
     all = [];
     cats.forEach(function (c) {
       c.items.forEach(function (r, i) {
@@ -67,12 +73,18 @@
 
   function saveLocal() { try { localStorage.setItem(LS_KEY, JSON.stringify(Array.from(favs))); } catch (e) {} }
   function norm(s) { return (s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[’]/g, "'"); }
-  var STOP = ["di","a","da","in","con","su","per","tra","fra","il","lo","la","i","gli","le","un","uno","una","e","o","del","della","dei","delle","al","alla","the","an","to","of","and","or","der","die","das","ein","eine","und"];
+
+  // Parole da ignorare: quelle della lingua di partenza (base_it.js) + quelle della lingua scelta.
+  var BASE = window.BASE_LANG || { stop: [], weak: [] };
+  var STOP = [], WEAK = [];
+
   function stem(w) { return w.length > 4 ? w.slice(0, -1) : w; }
   function terms() {
-    return norm(query).trim().split(/[\s,.;:!?\/]+/)
-      .filter(function (w) { return w && STOP.indexOf(w) < 0; })
-      .map(stem);
+    var w = norm(query).trim().split(/[\s,.;:!?\/]+/)
+      .filter(function (x) { return x && STOP.indexOf(x) < 0; });
+    var strong = w.filter(function (x) { return WEAK.indexOf(x) < 0; });
+    var use = strong.some(function (x) { return x.length >= 4; }) ? strong : w;
+    return use.map(stem);
   }
   function esc(s) { return (s || "").replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function hl(text) {
@@ -94,6 +106,18 @@
     });
     return out + esc(text.slice(pos));
   }
+
+  // Pertinenza: parola nella frase o nella traduzione = 3, nell'esempio = 2, solo nei tag o nel titolo = 1.
+  // Le parole di contorno non servono a trovare, ma danno un piccolo bonus se compaiono nella frase.
+  function score(it) {
+    var a = norm(it.en + " " + it.it), b = norm(it.ex + " " + it.exIt), s = 0, t = terms();
+    t.forEach(function (w) { s += a.indexOf(w) >= 0 ? 3 : b.indexOf(w) >= 0 ? 2 : 1; });
+    norm(query).trim().split(/[\s,.;:!?\/]+/).forEach(function (x) {
+      if (x && WEAK.indexOf(x) >= 0 && t.indexOf(stem(x)) < 0 && a.indexOf(stem(x)) >= 0) s += 1;
+    });
+    return s;
+  }  
+
 
   function matches(it) {
     if (view === "fav" && !favs.has(it.id)) return false;
@@ -152,20 +176,35 @@
     var shown = sections.reduce(function (n, s) {
       return n + s.groups.reduce(function (m, g) { return m + g.items.length; }, 0);
     }, 0);
-    sections.forEach(function (s) {
-      var parts = "", count = 0;
-      s.groups.forEach(function (g) {
+    var blocks = [];
+    sections.forEach(function (s, si) {
+      var groups = [], count = 0, best = 0;
+      s.groups.forEach(function (g, gi) {
         var rows = all.filter(function (it) { return it.cat === g.id && matches(it); });
         if (!rows.length) return;
+        var gBest = 0;
+        if (searching) {
+          rows.forEach(function (it) { it._s = score(it); if (it._s > gBest) gBest = it._s; });
+          rows.sort(function (a, b) { return b._s - a._s; });
+        }
+        if (gBest > best) best = gBest;
         count += rows.length;
-        parts += '<h3 class="sub">' + esc(g.title) + '</h3>' + rows.map(itemHTML).join("");
+        groups.push({ best: gBest, i: gi, html: '<h3 class="sub">' + esc(g.title) + '</h3>' + rows.map(itemHTML).join("") });
       });
-      if (!count) return;
-      total += count;
+      // Anche i gruppi dentro la sezione: prima i più pertinenti.
+      if (searching) groups.sort(function (a, b) { return b.best - a.best || a.i - b.i; });
+      var parts = groups.map(function (g) { return g.html; }).join("");
+      if (count) blocks.push({ s: s, parts: parts, count: count, best: best, i: si });
+    });
+    // Durante la ricerca le sezioni più pertinenti vanno in alto.
+    if (searching) blocks.sort(function (a, b) { return b.best - a.best || a.i - b.i; });
+    blocks.forEach(function (b) {
+      var s = b.s;
+      total += b.count;
       var open = searching || view === "fav" || openState[s.id];
       html += '<details class="cat" data-cat="' + s.id + '" style="--c:' + s.color + '"' + (open ? " open" : "") + '>' +
         '<summary><span class="tile">' + s.icon + '</span><span class="ttl">' + esc(s.title) + '</span>' +
-        '<span class="n">' + count + '</span></summary><div class="body">' + parts + '</div></details>';
+        '<span class="n">' + b.count + '</span></summary><div class="body">' + b.parts + '</div></details>';
     });
     if (!total) {
       html = '<div class="empty">' + (view === "fav" && !searching
@@ -607,13 +646,13 @@
       });
       sb.auth.onAuthStateChange(function (event, session) {
         user = session ? session.user : null;
-        if (event === "SIGNED_OUT") { favs.clear(); saveLocal(); setLang("eng"); }
+        if (event === "SIGNED_OUT") { favs.clear(); saveLocal(); setLang(LANG_ORDER[0]); }
         drawAuth(); syncRemote(); gate();
       });
     };
     document.head.appendChild(s);
   }
-  loadLang("eng");
+  loadLang(LANG_ORDER[0]);
   applyLangUI();
   render();
   initAuth();

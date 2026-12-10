@@ -47,7 +47,9 @@ window.CATEGORIES = [
  ["Good night","Buonanotte","Good night, sleep well.","Buonanotte, dormi bene.","Si dice per salutare la sera, di solito prima di andare a dormire. All'arrivo si dice good evening.","sera saluto dormire"],
  ["Long time no see!","Quanto tempo!","Long time no see! How have you been?","Quanto tempo! Come stai?","Informale.","rivedersi saluto"],
  ["What do you do?","Che lavoro fai?","What do you do for a living?","Che lavoro fai?","Alla lettera: che cosa fai?","professione domanda mestiere","lavoro"],
- ["Is this your first time in…?","È la tua prima volta a / in…?","Is this your first time in Italy?","È la tua prima volta in Italia?","","visita viaggio","viaggi"]
+ ["Is this your first time in…?","È la tua prima volta a / in…?","Is this your first time in Italy?","È la tua prima volta in Italia?","","visita viaggio","viaggi"],
+ ["I'd like to meet new people.","Vorrei conoscere gente nuova.","I've just moved here and I'd like to meet new people.","Mi sono appena trasferito e vorrei conoscere gente nuova.","Meet = conoscere qualcuno per la prima volta.","persone amici amicizia socializzare"],
+ ["I'd like to make new friends.","Vorrei fare nuove amicizie.","I'd like to make new friends in the city.","Vorrei fare nuove amicizie in città.","Make friends = fare amicizia.","persone conoscere"]
 ]},
 { id:"rapporti", title:"Rapporti e reazioni", items:[
  ["Thanks for…","Grazie per…","Thanks for helping me.","Grazie per avermi aiutato.","Dopo “thanks for” il verbo prende -ing.","ringraziare"],
@@ -97,7 +99,7 @@ window.CATEGORIES = [
  ["Did you enjoy the show?","Ti è piaciuto lo spettacolo?","The show starts at eight.","Lo spettacolo comincia alle otto.","Show è anche un verbo: mostrare.","teatro concerto"],
  ["Do you want to go to the cinema?","Ti va di andare al cinema?","Is there a good film on at the cinema?","Danno un bel film al cinema?","","uscire"],
  ["Have you seen that film?","Hai visto quel film?","It's a really good film.","È un film davvero bello.","","cinema"],
- ["Is the museum open today?","Il museo è aperto oggi?","The museum is closed on Mondays.","Il museo è chiuso il lunedì.","","orari","viaggi"],
+ ["Is the museum open today?","Il museo è aperto oggi?","The museum is closed on Mondays.","Il museo è chiuso il lunedì.","","orari apertura","viaggi"],
  ["Do you want to watch a film?","Vuoi guardare un film?","We watched a film last night.","Abbiamo guardato un film ieri sera.","Look at = rivolgere lo sguardo; watch = guardare con attenzione per un po' di tempo, di solito qualcosa che si muove o cambia. Per un film al cinema si dice anche see.","serie televisione"],
  ["I'd like to invite you to…","Vorrei invitarti a…","She invited us to dinner.","Ci ha invitati a cena.","",""],
  ["I suggest…","Propongo di… / Suggerisco di…","I suggest taking a taxi.","Propongo di prendere un taxi.","Si usa suggest + -ing.","suggerire proporre consigliare"],
@@ -153,7 +155,9 @@ window.CATEGORIES = [
  ["I want to quit.","Voglio smettere.","I want to quit smoking.","Voglio smettere di fumare.","Quit = smettere o lasciare un'attività.","lasciare lavoro"],
  ["I'm about to…","Sto per…","I'm about to leave. Can I call you back?","Sto per uscire. Posso richiamarti?","Be about to = essere sul punto di fare qualcosa.","stare sul punto"],
  ["If all goes well, …","Se tutto va bene, …","If all goes well, we'll move in June.","Se tutto va bene, ci trasferiamo a giugno.","","condizionale"],
- ["Next time, I'll…","La prossima volta…","Next time, I'll book in advance.","La prossima volta prenoterò in anticipo.","","futuro"]
+ ["Next time, I'll…","La prossima volta…","Next time, I'll book in advance.","La prossima volta prenoterò in anticipo.","","futuro"],
+ ["I'd like to go on holiday.","Vorrei andare in vacanza.","I'd like to go on holiday in August.","Vorrei andare in vacanza ad agosto.","On holiday è britannico; in americano on vacation.","ferie viaggio partire","viaggi"],
+ ["I need a holiday.","Ho bisogno di una vacanza.","I'm exhausted. I really need a holiday.","Sono esausto. Ho proprio bisogno di una vacanza.","","ferie riposo staccare","viaggi"]
 ]},
 { id:"gusti", title:"Gusti ed emozioni", items:[
  ["I feel…","Mi sento…","I feel a bit tired.","Mi sento un po' stanco.","","sentirsi stato d'animo"],
@@ -462,7 +466,10 @@ window.CATEGORIES = [
  ["Where do I change?","Dove devo cambiare?","Where do I change for the airport?","Dove devo cambiare per l'aeroporto?","Change = cambiare treno o linea.","coincidenza linea","viaggi"],
  ["We missed our connection.","Abbiamo perso la coincidenza.","We missed our connection in Frankfurt.","Abbiamo perso la coincidenza a Francoforte.","Per un mezzo di trasporto si usa miss, non lose.","perdere","viaggi"],
  ["The train is delayed.","Il treno è in ritardo.","The train is delayed by twenty minutes.","Il treno ha venti minuti di ritardo.","Delayed = in ritardo, per mezzi e voli.","","viaggi"],
- ["I'd like to rent a car.","Vorrei noleggiare una macchina.","I'd like to rent a car for three days.","Vorrei noleggiare una macchina per tre giorni.","Nel Regno Unito si dice anche hire a car.","auto autonoleggio","viaggi"]
+ ["I'd like to rent a car.","Vorrei noleggiare una macchina.","I'd like to rent a car for three days.","Vorrei noleggiare una macchina per tre giorni.","Nel Regno Unito si dice anche hire a car.","auto autonoleggio","viaggi"],
+ ["Which platform does it leave from?","Da quale binario parte?","Which platform does the train to London leave from?","Da quale binario parte il treno per Londra?","Platform = binario. In americano anche track.","partenza","viaggi"],
+ ["I need to get petrol.","Devo fare benzina.","I need to get petrol before the motorway.","Devo fare benzina prima dell'autostrada.","Petrol è britannico; in americano gas. Petrol station = distributore.","carburante distributore","viaggi"],
+ ["Where are you going on holiday?","Dove vai in vacanza?","Where are you going on holiday this summer?","Dove vai in vacanza quest'estate?","","ferie","viaggi"]
 ]},
 { id:"cibo", title:"Cibo e ristoranti", items:[
  ["Could we have a table for two?","Potremmo avere un tavolo per due?","","","","ristorante prenotare","cibo"],
@@ -491,7 +498,9 @@ window.CATEGORIES = [
  ["Is service included?","Il servizio è incluso?","Is service included in the bill?","Il servizio è incluso nel conto?","","mancia coperto","cibo"],
  ["Could we see the menu?","Potremmo vedere il menù?","Could we see the menu, please?","Potremmo vedere il menù, per favore?","","carta","cibo"],
  ["I'm vegetarian.","Sono vegetariano.","I'm vegetarian. Is there anything without meat?","Sono vegetariano. C'è qualcosa senza carne?","Vegan = vegano.","vegano","cibo"],
- ["A beer, please.","Una birra, per favore.","A small beer and a glass of water, please.","Una birra piccola e un bicchiere d'acqua, per favore.","Draught beer = birra alla spina.","bere bevanda spina","cibo"]
+ ["A beer, please.","Una birra, per favore.","A small beer and a glass of water, please.","Una birra piccola e un bicchiere d'acqua, per favore.","Draught beer = birra alla spina.","bere bevanda spina","cibo"],
+ ["Some bread, please.","Del pane, per favore.","Could we have some more bread, please?","Potremmo avere ancora un po' di pane, per favore?","Bread non ha plurale: a loaf of bread = una pagnotta.","panetteria","cibo"],
+ ["A glass of red wine, please.","Un bicchiere di vino rosso, per favore.","A glass of red wine and a sparkling water, please.","Un bicchiere di vino rosso e un'acqua frizzante, per favore.","White wine = vino bianco.","bianco bere","cibo"]
 ]},
 { id:"acquisti", title:"Acquisti e alloggio", items:[
  ["I'm looking for…","Sto cercando…","I'm looking for a jacket.","Sto cercando una giacca.","","cercare negozio"],
@@ -503,7 +512,7 @@ window.CATEGORIES = [
  ["I have a reservation under…","Ho una prenotazione a nome…","I have a reservation under Rossi.","Ho una prenotazione a nome Rossi.","","hotel","viaggi"],
  ["Is breakfast included?","La colazione è inclusa?","","","","hotel","viaggi"],
  ["Would it be possible to check out later?","Sarebbe possibile lasciare la camera più tardi?","","","","hotel check-out","viaggi"],
- ["What time does the shop close?","A che ora chiude il negozio?","The shop closes at seven.","Il negozio chiude alle sette.","","orari chiusura"],
+ ["What time does the shop close?","A che ora chiude il negozio?","The shop closes at seven.","Il negozio chiude alle sette.","","orari chiusura apertura"],
  ["We buy fruit at the market.","Compriamo la frutta al mercato.","The market is open on Saturdays.","Il mercato è aperto il sabato.","","","cibo"],
  ["I don't have enough money.","Non ho abbastanza soldi.","How much money do you need?","Di quanti soldi hai bisogno?","Money non ha il plurale.","denaro","banca"],
  ["How much is it?","Quanto costa?","How much is this jacket?","Quanto costa questa giacca?","","prezzo"],
@@ -531,7 +540,9 @@ window.CATEGORIES = [
  ["Is there a discount?","C'è uno sconto?","Is there a discount for students?","C'è uno sconto per gli studenti?","","prezzo"],
  ["It's on sale.","È in saldo.","These shoes are on sale.","Queste scarpe sono in saldo.","","offerta sconto"],
  ["Could I get a refund?","Potrei avere un rimborso?","Could I get a refund for this?","Potrei avere un rimborso per questo?","","restituire","banca"],
- ["Can I have the receipt?","Posso avere lo scontrino?","Can I have the receipt, please?","Posso avere lo scontrino, per favore?","In receipt la p non si pronuncia.","ricevuta"]
+ ["Can I have the receipt?","Posso avere lo scontrino?","Can I have the receipt, please?","Posso avere lo scontrino, per favore?","In receipt la p non si pronuncia.","ricevuta"],
+ ["Is there a supermarket near here?","C'è un supermercato qui vicino?","Is there a supermarket open on Sunday?","C'è un supermercato aperto la domenica?","","spesa alimentari","cibo"],
+ ["It's a present.","È un regalo.","It's a present. Could you wrap it, please?","È un regalo. Può incartarlo, per favore?","Present o gift = regalo. Wrap = incartare.","pacchetto puoi potresti"]
 ]},
 { id:"problemi", title:"Problemi e imprevisti", items:[
  ["There's something wrong with…","C'è qualcosa che non va con…","There's something wrong with my phone.","Il mio telefono ha qualcosa che non va.","","problema guasto"],
@@ -571,7 +582,9 @@ window.CATEGORIES = [
  ["Can you repair it?","Puoi ripararlo?","Can you repair my bike?","Puoi riparare la mia bici?","Repair = riparare o sistemare qualcosa.","sistemare aggiustare potresti","casa"],
  ["I've missed my train.","Ho perso il treno.","I've missed my train. What should I do?","Ho perso il treno. Che cosa devo fare?","Per un mezzo si usa miss; lose = smarrire.","perdere","viaggi"],
  ["I'm locked out.","Sono rimasto chiuso fuori.","I'm locked out. I left my keys inside.","Sono rimasto chiuso fuori. Ho lasciato le chiavi dentro.","","","casa"],
- ["I've got a flat tyre.","Ho una gomma a terra.","I've got a flat tyre. Can you help?","Ho una gomma a terra. Puoi aiutarmi?","In inglese americano: flat tire.","bucata ruota forata potresti","viaggi"]
+ ["I've got a flat tyre.","Ho una gomma a terra.","I've got a flat tyre. Can you help?","Ho una gomma a terra. Puoi aiutarmi?","In inglese americano: flat tire.","bucata ruota forata potresti","viaggi"],
+ ["I need to call the police.","Devo chiamare la polizia.","Someone broke into my car. I need to call the police.","Qualcuno è entrato nella mia macchina. Devo chiamare la polizia.","Emergenza: 999 nel Regno Unito, 911 negli USA, 112 in Europa.","carabinieri denuncia emergenza"],
+ ["I've lost my ID card.","Ho perso la carta d'identità.","I've lost my ID card. Where can I report it?","Ho perso la carta d'identità. Dove posso denunciarlo?","ID card = carta d'identità. Driving licence = patente.","documento","viaggi"]
 ]},
 { id:"capire", title:"Capire e farsi capire", items:[
  ["Sorry, I didn't catch that.","Scusa, non ho capito quello che hai detto.","","","","capire"],
@@ -771,7 +784,7 @@ window.CATEGORIES = [
  ["I feel sick.","Ho la nausea.","I feel sick. I think it was the fish.","Ho la nausea. Credo sia stato il pesce.","In inglese britannico be sick significa anche vomitare.","nauseato vomito stomaco","salute"],
  ["I twisted my ankle.","Mi sono slogato la caviglia.","I twisted my ankle on the stairs.","Mi sono slogato la caviglia sulle scale.","Twist = storcere, slogare.","slogare storta slogatura","salute"],
  ["I have trouble sleeping.","Faccio fatica a dormire.","I've been having trouble sleeping lately.","Ultimamente faccio fatica a dormire.","","sonno insonnia","salute"],
- ["I'm exhausted.","Sono esausto.","I'm exhausted after the trip.","Sono esausto dopo il viaggio.","Più forte di tired.","stanco stanchezza energia","salute"],
+ ["I'm exhausted.","Sono esausto.","I'm exhausted after the trip.","Sono esausto dopo il viaggio.","Più forte di tired.","stanco stanchezza energia morto distrutto","salute"],
  ["I'm stressed out.","Sono molto stressato.","I'm stressed out because of work.","Sono molto stressato per il lavoro.","Informale.","ansia","salute"],
  ["I'd like to book an appointment.","Vorrei prenotare una visita.","I'd like to book an appointment with Dr Smith.","Vorrei prenotare una visita con il dottor Smith.","Book = prenotare. Appointment = appuntamento, visita.","appuntamento medico","salute"],
  ["I have a doctor's appointment.","Ho una visita dal medico.","I have a doctor's appointment at three.","Ho una visita dal medico alle tre.","","appuntamento dottore","salute"],
@@ -807,7 +820,7 @@ window.CATEGORIES = [
  ["My parents live in…","I miei genitori vivono a…","My parents live in Naples.","I miei genitori vivono a Napoli.","Parents = genitori; relatives = parenti.","madre padre mamma papà","famiglia"],
  ["My mum / my dad","Mia mamma / mio papà","My mum calls me every Sunday.","Mia mamma mi chiama ogni domenica.","Mum è britannico; in americano mom. Formale: mother, father.","madre padre genitori","famiglia"],
  ["She's my girlfriend.","È la mia ragazza.","She's my girlfriend. We met at university.","È la mia ragazza. Ci siamo conosciuti all'università.","Boyfriend = ragazzo, fidanzato.","fidanzata","famiglia"],
- ["We're getting married.","Ci sposiamo.","We're getting married in June.","Ci sposiamo a giugno.","Engaged = fidanzati ufficialmente.","matrimonio sposarsi nozze","famiglia"],
+ ["We're getting married.","Ci sposiamo.","We're getting married in June.","Ci sposiamo a giugno.","Engaged = fidanzati ufficialmente.","matrimonio sposarsi nozze sposato","famiglia"],
  ["We've been together for…","Stiamo insieme da…","We've been together for five years.","Stiamo insieme da cinque anni.","","relazione coppia","famiglia"],
  ["I'm single.","Sono single.","I'm single at the moment.","Al momento sono single.","","relazione","famiglia"],
  ["My grandparents…","I miei nonni…","My grandparents live in the countryside.","I miei nonni vivono in campagna.","Grandma / grandpa = nonna / nonno.","","famiglia"],
@@ -845,7 +858,7 @@ window.CATEGORIES = [
  ["Save the file.","Salva il file.","Save the file before you close it.","Salva il file prima di chiuderlo.","Save significa anche risparmiare.","salvare documento","tecnologia"],
  ["Update the app.","Aggiorna l'app.","You need to update the app.","Devi aggiornare l'app.","Update vale anche come nome: aggiornamento.","aggiornamento","tecnologia"],
  ["There's no signal here.","Qui non c'è campo.","There's no signal here. I'll call you later.","Qui non c'è campo. Ti richiamo più tardi.","","segnale telefono rete","tecnologia"]
-]}
+]},
 ];
 
 // OLD
@@ -871,7 +884,7 @@ window.SECTIONS = [
  { id:"ingiro",   icon:"🧭", title:"Viaggi, ristoranti e acquisti",   color:"#e09f1f", groups:["viaggi","cibo","acquisti","banca"] },
  { id:"volere",   icon:"🆘", title:"Aiuto, imprevisti e chiarimenti", color:"#3b82c4", groups:["aiuto","problemi","capire","tecnologia"] },
  { id:"lavoro",   icon:"💼", title:"Lavoro",                          color:"rgb(71, 51, 95)", groups:["lavoro"] },
- { id:"salute",  icon:"🩺", title:"Salute",                           color:"#da7598", groups:["salute"] },
+ { id:"salute",  icon:"🩺", title:"Salute",                          color:"#da7598", groups:["salute"] },
 ];
 
 window.SECTIONS_PHRASAL = [
@@ -879,4 +892,18 @@ window.SECTIONS_PHRASAL = [
  { id:"phrasal", icon:"🧩", title:"Phrasal verbs", color:"#1f7a5c", groups:["phrasal"] }
 ];
 
-window.LANG_DATA.eng = { CATEGORIES: window.CATEGORIES, SECTIONS: window.SECTIONS, SECTIONS_PHRASAL: window.SECTIONS_PHRASAL };
+window.LANG_DATA.eng = {
+  META: {
+    name: "English", label: "inglese", beta: false,
+    flag: "bandiera_eng.svg", alt: "Bandiera inglese",
+    prefix: "",                       // prefisso degli id dei preferiti: NON cambiarlo
+    ph: "Cerca in italiano o in inglese",
+    voice: "^en[-_](GB|US|AU|IE)",    // voci accettate per la pronuncia
+    lang: "en-GB"
+  },
+  SEARCH: {
+    stop: ["the","an","to","of","and","or"],
+    weak: ["i'd","want","like","would","need","go","do","make"]
+  },
+  CATEGORIES: window.CATEGORIES, SECTIONS: window.SECTIONS, SECTIONS_PHRASAL: window.SECTIONS_PHRASAL
+};

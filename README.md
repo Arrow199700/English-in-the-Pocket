@@ -106,21 +106,41 @@ Le traduzioni indicano il significato naturale nel contesto, non sempre la corri
 
 
 
-## Nuove modifiche applicabili
+## Nuove modifiche applicabili (aggiornato al 10 dicembre 2026)
 
 - **Pulsanti-etichetta per saltare ai gruppi.** Se un giorno le frasi diventassero molte di più (diverse centinaia), una soluzione più comoda di un secondo livello di toggle sarebbe una fila di piccoli pulsanti-etichetta ("Organizzarsi", "Accettare", "Futuro") sotto la barra di ricerca, per saltare direttamente al gruppo. Con la quantità attuale (circa 230 frasi) sarebbe già troppo.
 - **Altri verbi dall'Oxford 3000:**
 - **Sezione "Parole" (portafoglio, foglie)** e, se i dati crescono molto, il passaggio a Supabase: idee future, non urgenti. nuovi gruppi, per esempio comunicazione, spostamenti e soldi.
 
-- **Modi di dire:** arricchire i dati con parole italiane per la ricerca, altri modi di dire e note più complete.
+- **Modi di dire:** arricchire i dati con parole italiane per la ricerca, altri modi di dire e note più complete. fatta ✅
 
 - **Altri verbi dall'Oxford 3000:** nuovi gruppi, per esempio comunicazione, spostamenti e soldi.
 
 - **Irregolari:** restano come sono, finché non diventano un problema.
 
-- **Sezione "Parole" aggiungere vicino alla barra di ricerca, il tag da assegnarci (per esempio se sto cercando qualcosa inerente al Lavoro allora vorrei già filtrare per argomento "Lavoro💼")
+- **Sezione Chip del filtro per argomento:** in pausa (il codice è pronto, con il bordo tratteggiato).
+  Idea in valutazione: mettere i filtri dentro la barra di ricerca, allineati a destra.
+  Consiglio di Claude: non mettere tutti i 9 chip nella barra, perché su telefono non c'entrano.
+  Al loro posto, un'icona filtro a destra nella barra (accanto alla ✕) che apre i chip sotto la barra.
+  Quando un argomento è attivo, compare come piccolo chip dentro la barra, a sinistra della ✕.
+  aggiungere vicino alla barra di ricerca, il tag da assegnarci (per esempio se sto cercando qualcosa inerente al Lavoro allora vorrei già filtrare per argomento "Lavoro💼")
 
 - **Lingue multiple con le bandiere: in pausa.**  fatta ✅
 
+- **migliorare logica di ricerca. con tag nascosti e altra logica** fatta ✅
+
 - **Aggiungere una lingua di partenza** per rendere internazionale l'app, da fare quando e se otterrò più sostenitori
 
+
+Obiettivo: app indipendente dalla lingua. Aggiungere una lingua nuova deve voler dire solo creare data_<lingua>.js (più la bandiera e una riga in index.html), senza toccare app.js.
+Piano "app multilingua"
+Dati della lingua dentro il suo file. Ogni data_<lingua>.js contiene anche:
+  **-META:** nome, bandiera, prefisso dei preferiti, testo della barra di ricerca, voce per la pronuncia;
+  **-SEARCH:** le parole vuote (stop) e quelle di contorno (weak) di quella lingua.
+  **-Lingua di partenza** (italiano) in un file a parte, base_it.js, con le sue liste stop e weak. 
+  Prepara il terreno all'idea di una lingua di partenza diversa.
+
+ -**app.js generico. Niente più liste o lingue scritte dentro:** unisce le liste della lingua di partenza e di quella studiata. L'elenco delle lingue lo ricava dai file caricati.
+
+**-Ricerca ordinata per pertinenza:** prima le frasi che hanno le parole nella frase stessa, poi quelle che le hanno solo nei tag o nel titolo della categoria. Risolve casi come "vorrei conoscere" (31 risultati, con quella giusta in mezzo).
+Limite noto: il "taglio dell'ultima lettera" funziona per lingue con parole separate da spazi (italiano, inglese, tedesco, spagnolo, francese…). Non va bene per cinese o giapponese. fatta ✅
